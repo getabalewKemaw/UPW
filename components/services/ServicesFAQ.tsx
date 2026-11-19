@@ -42,29 +42,29 @@ export function ServicesFAQ() {
       className="w-full flex flex-col gap-8 sm:gap-10 pt-8 sm:pt-12 text-left items-start"
     >
       {/* Editorial Section Header */}
-      <div className="flex flex-col gap-3 text-left items-start w-full">
-        <div className="flex items-baseline gap-2.5 sm:gap-3">
-          <span className="text-xl sm:text-2xl font-light text-theme-muted">/</span>
-          <span className="text-xl sm:text-2xl font-light text-theme-muted tracking-tight">
+      <div className="flex flex-col gap-2.5 text-left items-start w-full">
+        <div className="flex items-baseline gap-2 sm:gap-2.5">
+          <span className="text-base sm:text-lg font-light text-theme-muted">/</span>
+          <span className="text-base sm:text-lg font-light text-theme-muted tracking-tight">
             frequently answered questions
           </span>
         </div>
-        <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[46px] font-light tracking-tight text-theme-primary leading-tight">
+        <h2 className="text-2xl sm:text-3xl md:text-4xl font-light tracking-tight text-theme-primary leading-tight">
           Working Together & Engagement Models
         </h2>
       </div>
 
       {/* Clean Editorial Q&A Roster - Full Width, Open, Visible, Zero Horizontal Line Clutter */}
-      <div className="w-full flex flex-col gap-8 sm:gap-10 pt-2">
+      <div className="w-full flex flex-col gap-6 sm:gap-8 pt-2">
         {FAQS.map((faq, idx) => (
           <article
             key={idx}
-            className="flex flex-col gap-2.5 w-full text-left items-start"
+            className="flex flex-col gap-1.5 w-full text-left items-start"
           >
-            <h3 className="text-2xl sm:text-3xl font-light text-theme-primary tracking-tight leading-snug w-full">
+            <h3 className="text-lg sm:text-xl md:text-2xl font-light text-theme-primary tracking-tight leading-snug w-full">
               {faq.question}
             </h3>
-            <p className="text-xl sm:text-2xl font-light text-theme-narrative leading-relaxed w-full">
+            <p className="text-sm sm:text-base md:text-lg font-light text-theme-narrative leading-relaxed w-full">
               {faq.answer}
             </p>
           </article>

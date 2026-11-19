@@ -138,25 +138,25 @@ export function EngineeringPageView() {
         aria-label="Engineering Philosophy"
         className="w-full flex flex-col gap-6 sm:gap-8 border-b border-theme/20 pb-12 sm:pb-16 pt-4 sm:pt-8 text-left items-start"
       >
-        <div className="flex items-baseline gap-2.5 sm:gap-3">
-          <span className="text-xl sm:text-2xl font-light text-theme-muted">/</span>
-          <span className="text-xl sm:text-2xl font-light text-theme-muted tracking-tight">
+        <div className="flex items-baseline gap-2 sm:gap-2.5">
+          <span className="text-base sm:text-lg font-light text-theme-muted">/</span>
+          <span className="text-base sm:text-lg font-light text-theme-muted tracking-tight">
             how I build & architect software
           </span>
         </div>
 
-        <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-[72px] font-light tracking-tight text-theme-primary leading-[1.08] w-full">
+        <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-light tracking-tight text-theme-primary leading-[1.15] sm:leading-[1.1] w-full">
           I Architect for What Your Business Actually Needs. Not for Hype.
         </h1>
 
-        <div className="flex items-baseline gap-2.5 sm:gap-3">
-          <span className="text-2xl sm:text-3xl font-light text-theme-muted">/</span>
-          <span className="hatch-text-band text-2xl sm:text-3xl md:text-4xl font-semibold tracking-[0.08em] [font-variant-caps:all-small-caps] select-none">
+        <div className="flex flex-wrap items-baseline gap-1.5 sm:gap-2">
+          <span className="text-base sm:text-lg md:text-xl font-light text-theme-muted">/</span>
+          <span className="hatch-text-band text-sm sm:text-base md:text-lg lg:text-xl font-semibold tracking-[0.06em] sm:tracking-[0.08em] [font-variant-caps:all-small-caps] select-none break-words">
             real-world optimization · sensible architecture · built to last
           </span>
         </div>
 
-        <p className="text-xl sm:text-2xl md:text-[26px] lg:text-[28px] font-light text-theme-narrative leading-relaxed w-full">
+        <p className="text-base sm:text-lg md:text-xl font-light text-theme-narrative leading-relaxed w-full">
           I optimize using what actually works and choose the right decision for your project. I don&apos;t use tools just because I can, and I don&apos;t force unnecessary complexity onto your company. Every decision starts with how your business works and what will make it fast, reliable, and affordable to maintain.
         </p>
 

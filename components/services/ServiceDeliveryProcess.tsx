@@ -113,17 +113,17 @@ export function ServiceDeliveryProcess() {
           </span>
         </div>
 
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 w-full">
-          <div className="flex flex-col gap-3 max-w-4xl">
-            <h2 className="text-4xl sm:text-5xl md:text-6xl lg:text-[56px] font-light tracking-tight text-theme-primary leading-[1.08]">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 w-full">
+          <div className="flex flex-col gap-2 max-w-4xl">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl lg:text-[44px] font-light tracking-tight text-theme-primary leading-[1.12]">
               How Every Project Is Delivered
             </h2>
-            <p className="text-xl sm:text-2xl md:text-[24px] lg:text-[26px] font-light text-theme-narrative leading-relaxed">
+            <p className="text-base sm:text-lg md:text-xl font-light text-theme-narrative leading-relaxed">
               Whether you need custom software, business automation, mobile apps, or engineering mentorship — the delivery process is the exact same reliable 3-step workflow: from initial scoping call to an affordable milestone agreement and rapid Agile shipping.
             </p>
           </div>
 
-          <div className="text-xl sm:text-2xl font-light text-theme-muted shrink-0 pb-1 font-mono">
+          <div className="text-base sm:text-lg font-light text-theme-muted shrink-0 pb-1 font-mono">
             <span>
               <span className="text-theme-primary font-normal">3</span> connected phases
             </span>

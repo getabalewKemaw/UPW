@@ -2,13 +2,13 @@ import { TopicChips } from "./TopicChips";
 
 export function NarrativeBio() {
   return (
-    <section aria-label="Professional Overview" className="flex flex-col gap-7 pt-2">
-      <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[46px] font-light leading-snug tracking-tight text-theme-primary theme-level-3">
+    <section aria-label="Professional Overview" className="flex flex-col gap-4 sm:gap-6 pt-2">
+      <h2 className="text-xl sm:text-2xl md:text-3xl lg:text-[34px] font-light leading-snug tracking-tight text-theme-primary theme-level-3">
         I design, build, test, and deploy reliable software products — from user-facing applications to backend systems and AI-powered solutions.
       </h2>
 
-      {/* Large, Generous Lexend Narrative matching the exact recruiter-friendly brief */}
-      <div className="flex flex-col gap-6 text-xl sm:text-2xl md:text-[24px] lg:text-[27px] font-light text-theme-narrative leading-relaxed">
+      {/* Narrative Section with balanced readable scale */}
+      <div className="flex flex-col gap-3.5 sm:gap-5 text-base sm:text-lg md:text-xl font-light text-theme-narrative leading-relaxed">
         <div className="leading-relaxed theme-level-3">
           Full-Stack &amp; AI Software Engineer specialized in scalable production systems and modern web architecture, actively available for full-time engineering roles.
         </div>

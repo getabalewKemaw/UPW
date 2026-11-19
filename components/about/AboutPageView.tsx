@@ -31,26 +31,26 @@ export function AboutPageView() {
       <header aria-label="About Header" className="w-full flex flex-col gap-8 border-b border-theme/20 pb-8 sm:pb-12 pt-2">
         <div className="w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
           {/* Left Column: Full Editorial Text */}
-          <div className="lg:col-span-7 flex flex-col gap-5 text-left items-start">
-            <div className="flex items-baseline gap-2.5 sm:gap-3">
-              <span className="text-xl sm:text-2xl font-light text-theme-muted">/</span>
-              <span className="text-xl sm:text-2xl font-light text-theme-muted tracking-tight">
+          <div className="lg:col-span-7 flex flex-col gap-4 text-left items-start">
+            <div className="flex items-baseline gap-2 sm:gap-2.5">
+              <span className="text-base sm:text-lg font-light text-theme-muted">/</span>
+              <span className="text-base sm:text-lg font-light text-theme-muted tracking-tight">
                 about getabalew kemaw
               </span>
             </div>
 
-            <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-[62px] font-light tracking-tight text-theme-primary leading-[1.08]">
+            <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-light tracking-tight text-theme-primary leading-[1.15] sm:leading-[1.1]">
               Speed, UI Craftsmanship & Algorithmic Rigor.
             </h1>
 
-            <div className="flex items-baseline gap-2.5 sm:gap-3">
-              <span className="text-2xl sm:text-3xl font-light text-theme-muted">/</span>
-              <span className="hatch-text-band text-2xl sm:text-3xl font-semibold tracking-[0.08em] [font-variant-caps:all-small-caps] select-none">
+            <div className="flex flex-wrap items-baseline gap-1.5 sm:gap-2">
+              <span className="text-base sm:text-lg md:text-xl font-light text-theme-muted">/</span>
+              <span className="hatch-text-band text-sm sm:text-base md:text-lg lg:text-xl font-semibold tracking-[0.06em] sm:tracking-[0.08em] [font-variant-caps:all-small-caps] select-none break-words">
                 fullstack software engineer & ai researcher
               </span>
             </div>
 
-            <p className="text-xl sm:text-2xl md:text-[23px] font-light text-theme-narrative leading-relaxed pt-1">
+            <p className="text-base sm:text-lg md:text-xl font-light text-theme-narrative leading-relaxed pt-0.5">
               I am a software engineer based in <span className="text-theme-primary font-normal">Addis Ababa, Ethiopia</span>, working with founders and technical teams worldwide. Clients value me for two things: <strong className="font-semibold text-theme-primary">unusually fast execution speed</strong> and <strong className="font-semibold text-theme-primary">interfaces that feel exceptionally crafted and effortless to use</strong>.
             </p>
 

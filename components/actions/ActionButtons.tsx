@@ -26,13 +26,13 @@ export function ActionButtons() {
   };
 
   return (
-    <div className="flex flex-wrap items-center gap-4 pt-4 theme-level-6">
+    <div className="flex flex-wrap items-center gap-3 sm:gap-3.5 pt-3 theme-level-6">
       {/* 1. Services & Booking */}
       <Link
         href="/services"
         onClick={handleServicesClick}
         style={{ transitionDelay: "0ms" }}
-        className="inline-flex items-center gap-2.5 bg-theme-btn-primary text-theme-btn-primary px-6 py-3 rounded-[5px] text-base sm:text-lg md:text-xl font-normal hover:opacity-90 active:scale-95 transition-all cursor-pointer theme-level-6"
+        className="inline-flex items-center justify-center gap-2 bg-theme-btn-primary text-theme-btn-primary px-4 sm:px-5 py-2 sm:py-2.5 rounded-[5px] text-xs sm:text-sm md:text-base font-normal hover:opacity-90 active:scale-95 transition-all cursor-pointer theme-level-6"
       >
         <span>Services & booking</span>
       </Link>
@@ -44,9 +44,9 @@ export function ActionButtons() {
         rel="noopener noreferrer"
         onClick={() => sound.playClick()}
         style={{ transitionDelay: "45ms" }}
-        className="inline-flex items-center gap-2.5 border border-theme bg-theme-btn-secondary text-theme-btn-secondary hover:bg-theme-btn-secondary-hover px-6 py-3 rounded-[5px] text-base sm:text-lg md:text-xl font-normal transition-colors cursor-pointer theme-level-6"
+        className="inline-flex items-center justify-center gap-2 border border-theme bg-theme-btn-secondary text-theme-btn-secondary hover:bg-theme-btn-secondary-hover px-4 sm:px-5 py-2 sm:py-2.5 rounded-[5px] text-xs sm:text-sm md:text-base font-normal transition-colors cursor-pointer theme-level-6"
       >
-        <Download className="w-5 h-5" />
+        <Download className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
         <span>Download resume</span>
       </a>
 
@@ -55,7 +55,7 @@ export function ActionButtons() {
         href="#projects"
         onClick={handleViewProjects}
         style={{ transitionDelay: "90ms" }}
-        className="inline-flex items-center gap-2.5 border border-theme bg-theme-btn-secondary text-theme-btn-secondary hover:bg-theme-btn-secondary-hover px-6 py-3 rounded-[5px] text-base sm:text-lg md:text-xl font-normal transition-colors cursor-pointer theme-level-6"
+        className="inline-flex items-center justify-center gap-2 border border-theme bg-theme-btn-secondary text-theme-btn-secondary hover:bg-theme-btn-secondary-hover px-4 sm:px-5 py-2 sm:py-2.5 rounded-[5px] text-xs sm:text-sm md:text-base font-normal transition-colors cursor-pointer theme-level-6"
       >
         <span>View projects</span>
       </a>

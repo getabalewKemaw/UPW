@@ -44,28 +44,28 @@ export function AppointmentBookingSection({
       className="w-full flex flex-col gap-8 sm:gap-10 pt-10 sm:pt-14 scroll-mt-28"
     >
       {/* ---------------- Section Header ---------------- */}
-      <div className="flex flex-col gap-4 text-left items-start w-full">
-        <div className="flex items-baseline gap-2.5 sm:gap-3">
-          <span className="text-xl sm:text-2xl font-light text-theme-muted">/</span>
-          <span className="text-xl sm:text-2xl font-light text-theme-muted tracking-tight">
+      <div className="flex flex-col gap-3 text-left items-start w-full">
+        <div className="flex items-baseline gap-2 sm:gap-2.5">
+          <span className="text-base sm:text-lg font-light text-theme-muted">/</span>
+          <span className="text-base sm:text-lg font-light text-theme-muted tracking-tight">
             direct scheduling & architectural advisory
           </span>
         </div>
 
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 w-full">
-          <div className="flex flex-col gap-2 max-w-3xl">
-            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[46px] font-light tracking-tight text-theme-primary leading-tight">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-3 w-full">
+          <div className="flex flex-col gap-1.5 max-w-3xl">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-light tracking-tight text-theme-primary leading-tight">
               Technical Talk & Appointment Booking
             </h2>
-            <p className="text-xl sm:text-2xl md:text-[24px] font-light text-theme-narrative leading-relaxed">
+            <p className="text-base sm:text-lg md:text-xl font-light text-theme-narrative leading-relaxed">
               Schedule a focused architecture consultation, mentorship session, or technical talk directly with Getabalew.
             </p>
           </div>
 
-          <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-[4px] text-sm sm:text-base font-mono bg-theme-chip text-theme-primary shrink-0 pb-1">
-            <span className="relative flex h-2.5 w-2.5">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-[4px] text-xs sm:text-sm font-mono bg-theme-chip text-theme-primary shrink-0 pb-1">
+            <span className="relative flex h-2 w-2">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-theme-primary opacity-75" />
-              <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-theme-primary" />
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-theme-primary" />
             </span>
             <span className="font-medium text-theme-primary">&lt; 15 Min Direct Response</span>
           </div>
@@ -124,58 +124,58 @@ export function AppointmentBookingSection({
         </div>
 
         {/* ---------------- DIRECT MESSAGING TERMINAL ---------------- */}
-        <div className="p-6 sm:p-8 rounded-xl bg-theme-page/60 border border-theme/15 flex flex-col gap-6 text-left items-start w-full">
+        <div className="p-5 sm:p-7 rounded-xl bg-theme-page/60 border border-theme/15 flex flex-col gap-4 sm:gap-5 text-left items-start w-full">
           <div className="flex flex-col gap-2 max-w-3xl">
-            <div className="flex items-center gap-2.5">
-              <span className="relative flex h-2.5 w-2.5">
+            <div className="flex items-center gap-2">
+              <span className="relative flex h-2 w-2">
                 <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-theme-primary opacity-75" />
-                <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-theme-primary" />
+                <span className="relative inline-flex rounded-full h-2 w-2 bg-theme-primary" />
               </span>
-              <span className="text-xs sm:text-sm font-mono uppercase tracking-widest text-theme-muted font-medium">
+              <span className="text-xs font-mono uppercase tracking-widest text-theme-muted font-medium">
                 Instant Direct Communication
               </span>
             </div>
 
-            <h3 className="text-2xl sm:text-3xl md:text-4xl font-light text-theme-primary tracking-tight">
+            <h3 className="text-xl sm:text-2xl md:text-3xl font-light text-theme-primary tracking-tight">
               You can message me directly at{" "}
               <span className="text-theme-primary font-normal underline decoration-theme/50 underline-offset-4">
                 {CONTACT_EMAIL}
               </span>
             </h3>
 
-            <p className="text-lg sm:text-xl md:text-2xl font-light text-theme-narrative leading-relaxed">
+            <p className="text-sm sm:text-base md:text-lg font-light text-theme-narrative leading-relaxed">
               I almost always answer within <strong className="font-semibold text-theme-primary">15 minutes max</strong>. Drop a note regarding your project scope, consultation topic, or mentorship goal, and I will immediately lock in a meeting with you.
             </p>
           </div>
 
           {/* Action Buttons: Clean, Uncluttered, Flat */}
-          <div className="flex flex-wrap items-center gap-3.5 pt-2 w-full">
+          <div className="flex flex-wrap items-center gap-2.5 sm:gap-3.5 pt-2 w-full">
             {/* Primary: Direct Email Client Launch */}
             <a
               href={mailtoUrl}
               onClick={() => sound.playClick()}
-              className="inline-flex items-center gap-2.5 bg-theme-btn-primary text-theme-btn-primary px-7 py-3.5 rounded-[5px] text-base sm:text-lg font-normal hover:opacity-90 active:scale-95 transition-all cursor-pointer"
+              className="inline-flex items-center justify-center gap-2 bg-theme-btn-primary text-theme-btn-primary px-5 sm:px-7 py-2.5 sm:py-3.5 rounded-[5px] text-sm xs:text-base sm:text-lg font-normal hover:opacity-90 active:scale-95 transition-all cursor-pointer"
             >
-              <Mail className="w-5 h-5" />
+              <Mail className="w-4.5 h-4.5 sm:w-5 sm:h-5" />
               <span>Email me for {currentTier.title}</span>
-              <Send className="w-4 h-4 opacity-80" />
+              <Send className="w-3.5 h-3.5 sm:w-4 sm:h-4 opacity-80" />
             </a>
 
             {/* Secondary: Copy Email Address */}
             <button
               type="button"
               onClick={handleCopyEmail}
-              className="inline-flex items-center gap-2.5 bg-theme-chip text-theme-chip hover:bg-theme-chip-hover px-6 py-3.5 rounded-[4px] text-base sm:text-lg font-normal transition-colors cursor-pointer"
+              className="inline-flex items-center justify-center gap-2 bg-theme-chip text-theme-chip hover:bg-theme-chip-hover px-4.5 sm:px-6 py-2.5 sm:py-3.5 rounded-[4px] text-sm xs:text-base sm:text-lg font-normal transition-colors cursor-pointer"
             >
               {copied ? (
                 <>
-                  <Check className="w-5 h-5 text-theme-primary" />
-                  <span className="text-theme-primary font-medium">Copied {CONTACT_EMAIL}!</span>
+                  <Check className="w-4 h-4 sm:w-5 sm:h-5 text-theme-primary" />
+                  <span className="text-theme-primary font-medium">Copied!</span>
                 </>
               ) : (
                 <>
-                  <Copy className="w-5 h-5" />
-                  <span>Copy email ({CONTACT_EMAIL})</span>
+                  <Copy className="w-4 h-4 sm:w-5 sm:h-5" />
+                  <span>Copy email</span>
                 </>
               )}
             </button>
@@ -186,11 +186,11 @@ export function AppointmentBookingSection({
               target="_blank"
               rel="noopener noreferrer"
               onClick={() => sound.playClick()}
-              className="inline-flex items-center gap-2 bg-theme-chip text-theme-chip hover:bg-theme-chip-hover px-6 py-3.5 rounded-[4px] text-base sm:text-lg font-normal transition-colors cursor-pointer"
+              className="inline-flex items-center justify-center gap-2 bg-theme-chip text-theme-chip hover:bg-theme-chip-hover px-4.5 sm:px-6 py-2.5 sm:py-3.5 rounded-[4px] text-sm xs:text-base sm:text-lg font-normal transition-colors cursor-pointer"
             >
-              <TelegramIcon className="w-5 h-5 text-[#229ed9]" />
-              <span>Chat on Telegram</span>
-              <ExternalLink className="w-4 h-4 opacity-50" />
+              <TelegramIcon className="w-4.5 h-4.5 sm:w-5 sm:h-5 text-[#229ed9]" />
+              <span>Telegram</span>
+              <ExternalLink className="w-3.5 h-3.5 sm:w-4 sm:h-4 opacity-50" />
             </a>
           </div>
 

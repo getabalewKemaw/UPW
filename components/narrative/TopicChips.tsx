@@ -24,9 +24,9 @@ export function TopicChips() {
           type="button"
           onClick={() => handleChipClick(chip.id)}
           style={{ transitionDelay: `${index * 35}ms` }}
-          className={`inline-block px-4 py-1.5 rounded-[4px] text-lg sm:text-xl md:text-2xl font-light transition-all duration-300 cursor-pointer theme-level-4 ${
+          className={`inline-block px-3 sm:px-3.5 py-1 sm:py-1.5 rounded-[4px] text-xs sm:text-sm md:text-base font-light transition-all duration-300 cursor-pointer theme-level-4 ${
             activeChip === chip.id
-              ? "bg-theme-chip-active text-theme-chip-active"
+              ? "bg-theme-chip-active text-theme-chip-active font-normal"
               : "bg-theme-chip bg-theme-chip-hover text-theme-chip"
           }`}
         >

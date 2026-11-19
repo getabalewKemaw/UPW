@@ -87,32 +87,32 @@ export function ServiceCard({
       {/* ---------------- RIGHT COL: Title, Punchy Narrative, Quality/Training, Deliverables, Chips ---------------- */}
       <div className="flex-1 flex flex-col gap-5 text-left items-start">
         {/* Service Header */}
-        <div className="flex flex-col gap-1.5 w-full">
-          <h2 className="text-3xl sm:text-4xl md:text-[40px] font-light text-theme-primary tracking-tight leading-snug">
+        <div className="flex flex-col gap-1 w-full">
+          <h2 className="text-xl sm:text-2xl md:text-3xl font-light text-theme-primary tracking-tight leading-snug">
             {service.title}
           </h2>
-          <p className="text-lg sm:text-xl font-light text-theme-muted leading-relaxed">
+          <p className="text-sm sm:text-base font-light text-theme-muted leading-relaxed">
             {service.subtitle}
           </p>
         </div>
 
         {/* Narrative Overview */}
-        <p className="text-xl sm:text-2xl md:text-[24px] font-light text-theme-narrative leading-relaxed">
+        <p className="text-base sm:text-lg md:text-xl font-light text-theme-narrative leading-relaxed">
           {renderHighlightedText(service.overview)}
         </p>
 
         {/* Client Quality & Training Callout (Clean Tint, No Harsh Borders) */}
         {service.trainingAndQuality && (
-          <div className="p-4 sm:p-5 rounded-[4px] bg-theme-chip/50 flex items-start gap-3.5 w-full">
+          <div className="p-3.5 sm:p-4 rounded-[4px] bg-theme-chip/50 flex items-start gap-3 w-full">
             <div className="flex items-center gap-1.5 shrink-0 mt-0.5 text-theme-primary">
-              <ShieldCheck className="w-5 h-5 shrink-0" />
-              <GraduationCap className="w-5 h-5 shrink-0" />
+              <ShieldCheck className="w-4 h-4 shrink-0" />
+              <GraduationCap className="w-4 h-4 shrink-0" />
             </div>
             <div className="flex flex-col gap-0.5 text-left items-start">
               <span className="text-xs font-mono uppercase tracking-wider text-theme-primary font-semibold">
                 Quality & Software Training Guarantee:
               </span>
-              <p className="text-base sm:text-lg font-light text-theme-primary leading-relaxed">
+              <p className="text-xs sm:text-sm font-light text-theme-primary leading-relaxed">
                 {service.trainingAndQuality}
               </p>
             </div>
@@ -120,17 +120,17 @@ export function ServiceCard({
         )}
 
         {/* Core Deliverables List */}
-        <div className="flex flex-col gap-3 pt-1 w-full">
-          <span className="text-xs sm:text-sm font-mono uppercase tracking-wider text-theme-muted">
+        <div className="flex flex-col gap-2 pt-1 w-full">
+          <span className="text-xs font-mono uppercase tracking-wider text-theme-muted">
             What I deliver:
           </span>
-          <ul className="flex flex-col gap-3">
+          <ul className="flex flex-col gap-2">
             {service.deliverables.map((item, idx) => (
               <li
                 key={idx}
-                className="flex items-start gap-3.5 text-xl sm:text-2xl font-light text-theme-narrative leading-relaxed"
+                className="flex items-start gap-2.5 sm:gap-3 text-sm sm:text-base md:text-lg font-light text-theme-narrative leading-relaxed"
               >
-                <CheckCircle2 className="w-5 h-5 text-theme-primary mt-1.5 shrink-0 opacity-80" />
+                <CheckCircle2 className="w-4 h-4 text-theme-primary mt-1 shrink-0 opacity-80" />
                 <span>{renderHighlightedText(item)}</span>
               </li>
             ))}

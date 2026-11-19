@@ -19,37 +19,37 @@ export function ServicesHero() {
       {/* Side-by-Side Main Split (Services Hero Text on Left · World Connectivity Image on Right) */}
       <div className="w-full grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
         {/* Left Column: Editorial Info & Narrative */}
-        <div className="lg:col-span-7 flex flex-col gap-4 text-left items-start">
-          <div className="flex items-baseline gap-2.5 sm:gap-3">
-            <span className="text-xl sm:text-2xl font-light text-theme-muted">/</span>
-            <span className="text-xl sm:text-2xl font-light text-theme-muted tracking-tight">
+        <div className="lg:col-span-7 flex flex-col gap-3.5 text-left items-start">
+          <div className="flex items-baseline gap-2 sm:gap-2.5">
+            <span className="text-base sm:text-lg font-light text-theme-muted">/</span>
+            <span className="text-base sm:text-lg font-light text-theme-muted tracking-tight">
               engineering offerings & client services
             </span>
           </div>
 
-          <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-[60px] font-light tracking-tight text-theme-primary leading-[1.08]">
+          <h1 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-light tracking-tight text-theme-primary leading-[1.15] sm:leading-[1.1]">
             Custom Solutions, Business Automation & Software Training
           </h1>
 
-          <p className="text-xl sm:text-2xl md:text-[24px] font-light text-theme-narrative leading-relaxed">
+          <p className="text-base sm:text-lg md:text-xl font-light text-theme-narrative leading-relaxed">
             I develop custom software solutions that are <strong className="font-semibold text-theme-primary">easy to use</strong> and <strong className="font-semibold text-theme-primary">automate your business operations with exceptional quality</strong>. Because I care deeply about quality and reliability, I also provide <strong className="font-semibold text-theme-primary">complete hands-on software training</strong> so you and your team can operate your new systems with complete confidence.
           </p>
 
           {/* Quick Action Navigation Buttons */}
-          <div className="flex flex-wrap items-center gap-4 pt-3">
+          <div className="flex flex-wrap items-center gap-3 sm:gap-3.5 pt-2">
             <button
               type="button"
               onClick={scrollToBooking}
-              className="inline-flex items-center gap-2.5 bg-theme-btn-primary text-theme-btn-primary px-6 py-3 rounded-[5px] text-base sm:text-lg font-normal hover:opacity-90 active:scale-95 transition-all cursor-pointer"
+              className="inline-flex items-center justify-center gap-2 bg-theme-btn-primary text-theme-btn-primary px-4 sm:px-5 py-2 sm:py-2.5 rounded-[5px] text-xs sm:text-sm md:text-base font-normal hover:opacity-90 active:scale-95 transition-all cursor-pointer"
             >
-              <Calendar className="w-4.5 h-4.5" />
+              <Calendar className="w-3.5 h-3.5 sm:w-4 sm:h-4" />
               <span>Message & Book (&lt; 15 min response)</span>
             </button>
 
             <Link
               href="/"
               onClick={() => sound.playClick()}
-              className="inline-flex items-center gap-2 border border-theme bg-theme-btn-secondary text-theme-btn-secondary hover:bg-theme-btn-secondary-hover px-5 py-3 rounded-[3px] text-base sm:text-lg font-normal transition-colors cursor-pointer"
+              className="inline-flex items-center justify-center gap-2 border border-theme bg-theme-btn-secondary text-theme-btn-secondary hover:bg-theme-btn-secondary-hover px-4 sm:px-5 py-2 sm:py-2.5 rounded-[3px] text-xs sm:text-sm md:text-base font-normal transition-colors cursor-pointer"
             >
               <span>View portfolio</span>
             </Link>

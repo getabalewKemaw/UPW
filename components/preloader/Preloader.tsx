@@ -132,63 +132,63 @@ export function Preloader({ onComplete }: PreloaderProps) {
         style={{ backgroundImage: "var(--hatch-gradient)" }}
       />
 
-      {/* Header Bar: Status Telemetry & Clean Text Skip Button (No Rounded Badges) */}
-      <div className="relative z-10 w-full flex items-center justify-between text-xs sm:text-sm font-sans text-theme-muted tracking-wider uppercase">
-        <div className="flex items-center gap-3">
-          <span className="relative flex h-2.5 w-2.5">
+      {/* Header Bar: Status Telemetry & Clean Text Skip Button */}
+      <div className="relative z-10 w-full flex items-center justify-between text-[11px] sm:text-xs md:text-sm font-sans text-theme-muted tracking-wider uppercase">
+        <div className="flex items-center gap-2 sm:gap-3">
+          <span className="relative flex h-2 w-2 sm:h-2.5 sm:w-2.5 shrink-0">
             <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-            <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500" />
+            <span className="relative inline-flex rounded-full h-2 w-2 sm:h-2.5 sm:w-2.5 bg-emerald-500" />
           </span>
-          <span className="font-medium text-theme-primary">
+          <span className="font-medium text-theme-primary truncate max-w-[200px] sm:max-w-none">
             GK // BOOT [{current.step}/03]
           </span>
         </div>
 
-        {/* Clean Text Skip Button */}
+        {/* Clean Text Skip Button with comfortable touch target */}
         <button
           type="button"
           onClick={(e) => {
             e.stopPropagation();
             dismiss();
           }}
-          className="text-theme-muted hover:text-theme-primary transition-colors text-xs sm:text-sm font-sans font-medium uppercase tracking-widest cursor-pointer hover:underline underline-offset-4"
+          className="text-theme-muted hover:text-theme-primary transition-colors text-xs sm:text-sm font-sans font-medium uppercase tracking-widest cursor-pointer hover:underline underline-offset-4 py-2 px-1 shrink-0"
         >
           Skip ✕
         </button>
       </div>
 
       {/* Center Stage: Kinetic Masked Typography in Pure Lexend */}
-      <div className="relative z-10 flex flex-col items-center justify-center my-auto py-8 text-center font-sans">
-        {/* Pure Editorial Tagline (No Badges, No Borders) */}
-        <div className="overflow-hidden mb-3 sm:mb-4">
+      <div className="relative z-10 flex flex-col items-center justify-center my-auto py-4 sm:py-8 text-center font-sans w-full max-w-full px-2">
+        {/* Pure Editorial Tagline */}
+        <div className="overflow-hidden mb-2 sm:mb-4">
           <p
             key={current.tagline}
-            className="animate-in fade-in slide-in-from-bottom-2 duration-300 text-xs sm:text-sm md:text-base font-sans font-medium tracking-[0.25em] text-theme-muted uppercase"
+            className="animate-in fade-in slide-in-from-bottom-2 duration-300 text-[10px] sm:text-xs md:text-sm font-sans font-medium tracking-[0.2em] sm:tracking-[0.25em] text-theme-muted uppercase"
           >
             {current.tagline}
           </p>
         </div>
 
-        {/* Tall Dramatic Kinetic Headline in Lexend */}
-        <div className="relative min-h-[120px] sm:min-h-[180px] md:min-h-[240px] flex items-center justify-center overflow-hidden w-full max-w-6xl font-sans">
+        {/* Tall Dramatic Kinetic Headline in Lexend with responsive fluid sizing */}
+        <div className="relative min-h-[90px] sm:min-h-[140px] md:min-h-[220px] flex items-center justify-center overflow-hidden w-full max-w-5xl font-sans">
           {phaseIndex === 2 ? (
             /* Phase 3: Giant Multi-Color Monogram with Pure Lexend Subtitle */
-            <div className="flex flex-col items-center animate-in zoom-in-90 fade-in duration-500 ease-out font-sans">
-              <h1 className="text-8xl sm:text-[12rem] md:text-[15rem] lg:text-[18rem] font-black tracking-tighter hatch-text-band leading-none select-none drop-shadow-sm scale-100 hover:scale-[1.02] transition-transform font-sans">
+            <div className="flex flex-col items-center animate-in zoom-in-90 fade-in duration-500 ease-out font-sans w-full">
+              <h1 className="text-6xl sm:text-8xl md:text-[12rem] lg:text-[15rem] font-black tracking-tighter hatch-text-band leading-none select-none drop-shadow-sm font-sans">
                 GK
               </h1>
-              <div className="mt-3 sm:mt-5 flex items-center gap-3 font-sans text-base sm:text-xl md:text-2xl font-bold tracking-[0.25em] text-theme-primary uppercase">
-                <span className="w-4 sm:w-8 h-px bg-theme-primary/40" />
-                <span>{current.subtext}</span>
-                <span className="w-4 sm:w-8 h-px bg-theme-primary/40" />
+              <div className="mt-2 sm:mt-4 md:mt-5 flex items-center gap-2 sm:gap-3 font-sans text-xs sm:text-base md:text-xl lg:text-2xl font-bold tracking-[0.15em] sm:tracking-[0.25em] text-theme-primary uppercase">
+                <span className="w-3 sm:w-6 md:w-8 h-px bg-theme-primary/40 shrink-0" />
+                <span className="truncate">{current.subtext}</span>
+                <span className="w-3 sm:w-6 md:w-8 h-px bg-theme-primary/40 shrink-0" />
               </div>
             </div>
           ) : (
             /* Phases 1 & 2: Tall Display Typography in Pure Lexend */
-            <div className="overflow-hidden w-full font-sans">
+            <div className="overflow-hidden w-full font-sans px-2">
               <h1
                 key={current.headline}
-                className="text-4xl sm:text-6xl md:text-7xl lg:text-9xl font-black tracking-tighter uppercase leading-[0.95] text-theme-primary animate-in slide-in-from-bottom-12 fade-in duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] select-none font-sans"
+                className="text-2xl xs:text-3xl sm:text-5xl md:text-6xl lg:text-8xl font-black tracking-tighter uppercase leading-[1.05] sm:leading-[0.95] text-theme-primary animate-in slide-in-from-bottom-12 fade-in duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] select-none font-sans break-words"
               >
                 {current.headline}
               </h1>
@@ -197,10 +197,10 @@ export function Preloader({ onComplete }: PreloaderProps) {
         </div>
 
         {/* Clean Editorial Telemetry Readout in Pure Lexend */}
-        <div className="overflow-hidden mt-4 sm:mt-6 h-6">
+        <div className="overflow-hidden mt-3 sm:mt-6 min-h-[1.5rem] flex items-center justify-center">
           <p
             key={current.telemetry}
-            className="animate-in fade-in slide-in-from-bottom-2 duration-300 text-xs sm:text-sm font-sans font-normal text-theme-muted/80 tracking-wide"
+            className="animate-in fade-in slide-in-from-bottom-2 duration-300 text-[11px] sm:text-xs md:text-sm font-sans font-normal text-theme-muted/80 tracking-wide"
           >
             {current.telemetry}
           </p>

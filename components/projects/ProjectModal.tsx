@@ -135,14 +135,14 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
           </div>
 
           {/* Action Buttons: Matching ActionButtons.tsx Strategy */}
-          <div className="flex flex-wrap items-center gap-3">
+          <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 w-full">
             {project.evidence.liveUrl && (
               <a
                 href={project.evidence.liveUrl}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => sound.playClick()}
-                className="inline-flex items-center gap-2.5 bg-theme-btn-primary text-theme-btn-primary px-6 py-3 rounded-[5px] text-base sm:text-lg font-normal hover:opacity-90 active:scale-95 transition-all cursor-pointer"
+                className="inline-flex items-center justify-center gap-2 bg-theme-btn-primary text-theme-btn-primary px-5 sm:px-6 py-2.5 sm:py-3 rounded-[5px] text-sm xs:text-base sm:text-lg font-normal hover:opacity-90 active:scale-95 transition-all cursor-pointer"
               >
                 <span>Launch live platform</span>
                 <ExternalLink className="w-4 h-4 opacity-80" />
@@ -155,7 +155,7 @@ export function ProjectModal({ project, onClose }: ProjectModalProps) {
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={() => sound.playClick()}
-                className="inline-flex items-center gap-2.5 border border-theme bg-theme-btn-secondary text-theme-btn-secondary hover:bg-theme-btn-secondary-hover px-6 py-3 rounded-[3px] text-base sm:text-lg font-normal transition-colors cursor-pointer"
+                className="inline-flex items-center justify-center gap-2 border border-theme bg-theme-btn-secondary text-theme-btn-secondary hover:bg-theme-btn-secondary-hover px-5 sm:px-6 py-2.5 sm:py-3 rounded-[3px] text-sm xs:text-base sm:text-lg font-normal transition-colors cursor-pointer"
               >
                 <GithubIcon className="w-4.5 h-4.5" />
                 <span>View source repository</span>

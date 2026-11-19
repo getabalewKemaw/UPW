@@ -49,7 +49,7 @@ export function FooterSection() {
       {/* 1. TOP NAVIGATION & SOCIAL BAR (Increased comfortable font sizes) */}
       <div className="w-full flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-6 sm:pb-8 border-b border-theme/15">
         {/* Navigation Links */}
-        <nav className="flex flex-wrap items-center gap-6 sm:gap-8 text-lg sm:text-xl font-light text-theme-narrative">
+        <nav className="flex flex-wrap items-center gap-4 sm:gap-6 md:gap-8 text-base sm:text-lg md:text-xl font-light text-theme-narrative">
           <a
             href="#overview"
             onClick={() => sound.playClick()}
@@ -90,22 +90,22 @@ export function FooterSection() {
             onClick={() => sound.playClick()}
             className="inline-flex items-center gap-1.5 text-theme-primary hover:text-theme-primary/80 font-medium transition-colors"
           >
-            <Sparkles className="w-4.5 h-4.5" />
+            <Sparkles className="w-4 h-4 sm:w-4.5 sm:h-4.5" />
             <span>Services</span>
           </Link>
         </nav>
 
         {/* Social Links & Back to Top */}
-        <div className="flex flex-wrap items-center gap-5 sm:gap-7 text-base sm:text-lg">
+        <div className="flex flex-wrap items-center gap-3.5 sm:gap-6 text-sm sm:text-base md:text-lg w-full md:w-auto justify-between md:justify-end">
           <a
             href={SOCIAL_LINKS.github}
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => sound.playClick()}
-            className="inline-flex items-center gap-2.5 text-theme-muted hover:text-theme-primary transition-colors"
+            className="inline-flex items-center gap-2 text-theme-muted hover:text-theme-primary transition-colors"
             title="GitHub"
           >
-            <GithubIcon className="w-5 h-5" />
+            <GithubIcon className="w-4.5 h-4.5 sm:w-5 sm:h-5" />
             <span className="hidden sm:inline">GitHub</span>
           </a>
 
@@ -114,10 +114,10 @@ export function FooterSection() {
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => sound.playClick()}
-            className="inline-flex items-center gap-2.5 text-theme-muted hover:text-theme-primary transition-colors"
+            className="inline-flex items-center gap-2 text-theme-muted hover:text-theme-primary transition-colors"
             title="LinkedIn"
           >
-            <LinkedinIcon className="w-5 h-5 text-[#0077b5]" />
+            <LinkedinIcon className="w-4.5 h-4.5 sm:w-5 sm:h-5 text-[#0077b5]" />
             <span className="hidden sm:inline">LinkedIn</span>
           </a>
 
@@ -126,10 +126,10 @@ export function FooterSection() {
             target="_blank"
             rel="noopener noreferrer"
             onClick={() => sound.playClick()}
-            className="inline-flex items-center gap-2.5 text-theme-muted hover:text-theme-primary transition-colors"
+            className="inline-flex items-center gap-2 text-theme-muted hover:text-theme-primary transition-colors"
             title="Telegram"
           >
-            <TelegramIcon className="w-5 h-5 text-[#229ed9]" />
+            <TelegramIcon className="w-4.5 h-4.5 sm:w-5 sm:h-5 text-[#229ed9]" />
             <span className="hidden sm:inline">Telegram</span>
           </a>
 
@@ -137,21 +137,21 @@ export function FooterSection() {
             type="button"
             onClick={scrollToTop}
             aria-label="Back to top"
-            className="inline-flex items-center gap-2 px-5 py-2.5 rounded-[4px] border border-theme/30 bg-theme-chip text-theme-chip hover:bg-theme-chip-hover text-base sm:text-lg font-mono transition-colors cursor-pointer ml-auto md:ml-2"
+            className="inline-flex items-center gap-1.5 sm:gap-2 px-3.5 sm:px-5 py-2 sm:py-2.5 rounded-[4px] border border-theme/30 bg-theme-chip text-theme-chip hover:bg-theme-chip-hover text-sm sm:text-base md:text-lg font-mono transition-colors cursor-pointer ml-auto md:ml-2"
           >
             <span>Top</span>
-            <ArrowUp className="w-4.5 h-4.5" />
+            <ArrowUp className="w-4 h-4 sm:w-4.5 sm:h-4.5" />
           </button>
         </div>
       </div>
 
       {/* 2. METADATA ROW: COPYRIGHT & ADDIS ABABA TIMEZONE (Increased readable size) */}
-      <div className="w-full flex flex-col sm:flex-row items-center justify-between gap-4 text-base sm:text-lg font-mono text-theme-muted">
+      <div className="w-full flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 sm:gap-4 text-xs xs:text-sm sm:text-base font-mono text-theme-muted">
         <div>
           © {currentYear} GETABALEW KEMAW. ALL RIGHTS RESERVED.
         </div>
 
-        <div className="flex items-center gap-3 text-base sm:text-lg">
+        <div className="flex items-center gap-2 sm:gap-3 text-xs xs:text-sm sm:text-base">
           <span>Addis Ababa, ET</span>
           {currentTime && (
             <>

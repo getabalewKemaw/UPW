@@ -94,28 +94,28 @@ export function ContactSection() {
       className="w-full flex flex-col gap-8 sm:gap-10 pt-10 sm:pt-14 scroll-mt-28"
     >
       {/* Section Header */}
-      <div className="flex flex-col gap-3 text-left items-start w-full">
-        <div className="flex items-baseline gap-2.5 sm:gap-3">
-          <span className="text-xl sm:text-2xl font-light text-theme-muted">/</span>
-          <span className="text-xl sm:text-2xl font-light text-theme-muted tracking-tight">
+      <div className="flex flex-col gap-2.5 text-left items-start w-full">
+        <div className="flex items-baseline gap-2 sm:gap-2.5">
+          <span className="text-base sm:text-lg font-light text-theme-muted">/</span>
+          <span className="text-base sm:text-lg font-light text-theme-muted tracking-tight">
             contact & collaborations
           </span>
         </div>
 
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-4 w-full">
-          <div className="flex flex-col gap-2 max-w-3xl">
-            <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[46px] font-light tracking-tight text-theme-primary leading-tight">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-3 w-full">
+          <div className="flex flex-col gap-1.5 max-w-3xl">
+            <h2 className="text-2xl sm:text-3xl md:text-4xl font-light tracking-tight text-theme-primary leading-tight">
               Let&apos;s Build Something Exceptional
             </h2>
-            <p className="text-xl sm:text-2xl md:text-[24px] font-light text-theme-narrative leading-relaxed">
+            <p className="text-base sm:text-lg md:text-xl font-light text-theme-narrative leading-relaxed">
               Have a custom software project, business automation requirement, or training inquiry? Reach out below and I will respond promptly.
             </p>
           </div>
 
-          <div className="inline-flex items-center gap-2.5 px-4 py-2 rounded-[4px] text-sm sm:text-base font-mono bg-theme-chip text-theme-primary shrink-0 pb-1">
-            <span className="relative flex h-2.5 w-2.5">
+          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-[4px] text-xs sm:text-sm font-mono bg-theme-chip text-theme-primary shrink-0 pb-1">
+            <span className="relative flex h-2 w-2">
               <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-              <span className="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500" />
+              <span className="relative inline-flex rounded-full h-2 w-2 bg-emerald-500" />
             </span>
             <span className="font-semibold text-emerald-500">&lt; 15 Min Response Max</span>
           </div>

@@ -54,11 +54,11 @@ export function MobileNavDrawer({
   return (
     <div
       ref={drawerRef}
-      className="hatch-animated-border md:hidden mt-2.5 w-76 sm:w-84 rounded-2xl p-3.5 flex flex-col gap-2 shadow-[0_16px_40px_rgba(0,0,0,0.18)] dark:shadow-[0_16px_48px_rgba(0,0,0,0.7)] transition-all duration-300 animate-in fade-in slide-in-from-top-3"
+      className="hatch-animated-border xl:hidden mt-2 w-[calc(100vw-2rem)] max-w-xs rounded-2xl p-2.5 flex flex-col gap-1 shadow-[0_16px_40px_rgba(0,0,0,0.18)] dark:shadow-[0_16px_48px_rgba(0,0,0,0.7)] transition-all duration-300 animate-in fade-in slide-in-from-top-3 max-h-[80vh] overflow-y-auto"
       role="menu"
       aria-label="Mobile Navigation"
     >
-      <div className="px-3.5 py-2 text-xs sm:text-sm font-mono uppercase tracking-wider text-theme-muted opacity-75 border-b border-theme/40 mb-1">
+      <div className="px-3 py-1.5 text-[11px] font-mono uppercase tracking-wider text-theme-muted opacity-75 border-b border-theme/40 mb-1">
         Navigation
       </div>
 

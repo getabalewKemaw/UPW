@@ -10,7 +10,7 @@ export default function Home() {
   return (
     <main
       id="overview"
-      className="flex-1 w-full min-w-0 max-w-full bg-theme-main flex flex-col justify-center px-6 sm:px-10 md:px-12 lg:px-16 pt-32 sm:pt-36 md:pt-40 lg:pt-44 pb-16 sm:pb-20 md:pb-24"
+      className="flex-1 w-full min-w-0 max-w-full bg-theme-main flex flex-col justify-center px-4 sm:px-8 md:px-12 lg:px-16 pt-24 sm:pt-32 md:pt-40 lg:pt-44 pb-12 sm:pb-16 md:pb-24"
     >
       <div className="w-full flex flex-col gap-10 sm:gap-14 lg:gap-16">
         <ProfileHeader />
