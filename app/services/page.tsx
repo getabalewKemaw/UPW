@@ -6,6 +6,15 @@ export const metadata: Metadata = {
   title: "Engineering Services & Advisory · Getabalew Kemaw",
   description:
     "Custom software development, business automation, mobile application development, development mentorship, and technical talk appointment booking with Getabalew Kemaw.",
+  alternates: {
+    canonical: "/services",
+  },
+  openGraph: {
+    title: "Engineering Services & Advisory · Getabalew Kemaw",
+    description:
+      "Custom software development, business automation, mobile application development, development mentorship, and technical talk appointment booking with Getabalew Kemaw.",
+    url: "https://getabalewkemaw.pro.et/services",
+  },
 };
 
 export default function ServicesPage() {

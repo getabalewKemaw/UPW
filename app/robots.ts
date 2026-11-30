@@ -1,7 +1,7 @@
 import { MetadataRoute } from "next";
 
 export default function robots(): MetadataRoute.Robots {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://getabalewkemaw.dev";
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://getabalewkemaw.pro.et";
 
   return {
     rules: [
@@ -11,6 +11,14 @@ export default function robots(): MetadataRoute.Robots {
       },
       {
         userAgent: [
+          "Googlebot",
+          "Googlebot-Image",
+          "Googlebot-Mobile",
+          "Bingbot",
+          "Slurp",
+          "DuckDuckBot",
+          "Baiduspider",
+          "YandexBot",
           "GPTBot",
           "ChatGPT-User",
           "ClaudeBot",
@@ -23,5 +31,6 @@ export default function robots(): MetadataRoute.Robots {
       },
     ],
     sitemap: `${baseUrl}/sitemap.xml`,
+    host: baseUrl,
   };
 }

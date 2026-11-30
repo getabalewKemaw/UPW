@@ -6,6 +6,15 @@ export const metadata: Metadata = {
   title: "About · Getabalew Kemaw · Fullstack Software Engineer & AI Researcher",
   description:
     "Learn about Getabalew Kemaw — fullstack software engineer, AI researcher, and builder known for fast execution velocity, exceptional UI/UX craftsmanship, clear communication, and client trust.",
+  alternates: {
+    canonical: "/about",
+  },
+  openGraph: {
+    title: "About · Getabalew Kemaw · Fullstack Software Engineer & AI Researcher",
+    description:
+      "Learn about Getabalew Kemaw — fullstack software engineer, AI researcher, and builder based in Addis Ababa, Ethiopia.",
+    url: "https://getabalewkemaw.pro.et/about",
+  },
 };
 
 export default function AboutPage() {

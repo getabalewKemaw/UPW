@@ -1,31 +1,31 @@
 import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://getabalewkemaw.dev";
-  const buildDate = new Date("2026-10-14T00:00:00.000Z");
+  const baseUrl = process.env.NEXT_PUBLIC_SITE_URL || "https://getabalewkemaw.pro.et";
+  const currentDate = new Date();
 
   return [
     {
       url: `${baseUrl}`,
-      lastModified: buildDate,
+      lastModified: currentDate,
       changeFrequency: "weekly",
       priority: 1.0,
     },
     {
       url: `${baseUrl}/services`,
-      lastModified: buildDate,
+      lastModified: currentDate,
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
       url: `${baseUrl}/engineering`,
-      lastModified: buildDate,
+      lastModified: currentDate,
       changeFrequency: "weekly",
       priority: 0.9,
     },
     {
       url: `${baseUrl}/about`,
-      lastModified: buildDate,
+      lastModified: currentDate,
       changeFrequency: "monthly",
       priority: 0.8,
     },
