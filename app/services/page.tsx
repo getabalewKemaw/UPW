@@ -3,7 +3,7 @@ import { ServicesPageView } from "@/components/services/ServicesPageView";
 import { FooterSection } from "@/components/footer/FooterSection";
 
 export const metadata: Metadata = {
-  title: "Engineering Services & Advisory · Getabalew Kemaw",
+  title: "Engineering Services & Advisory",
   description:
     "Custom software development, business automation, mobile application development, development mentorship, and technical talk appointment booking with Getabalew Kemaw.",
   alternates: {

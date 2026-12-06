@@ -3,7 +3,7 @@ import { AboutPageView } from "@/components/about/AboutPageView";
 import { FooterSection } from "@/components/footer/FooterSection";
 
 export const metadata: Metadata = {
-  title: "About · Getabalew Kemaw · Fullstack Software Engineer & AI Researcher",
+  title: "About — Fullstack Software Engineer & AI Researcher",
   description:
     "Learn about Getabalew Kemaw — fullstack software engineer, AI researcher, and builder known for fast execution velocity, exceptional UI/UX craftsmanship, clear communication, and client trust.",
   alternates: {

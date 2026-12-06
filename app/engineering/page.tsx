@@ -3,7 +3,7 @@ import { EngineeringPageView } from "@/components/engineering/EngineeringPageVie
 import { FooterSection } from "@/components/footer/FooterSection";
 
 export const metadata: Metadata = {
-  title: "Engineering & Technical Deep Dives · Getabalew Kemaw",
+  title: "Engineering & Technical Deep Dives",
   description:
     "Explore architectural decisions, database query optimizations, automated Playwright QA suites, multi-stage Docker DevOps pipelines, and Hybrid Search RAG architectures built by Getabalew Kemaw.",
   alternates: {

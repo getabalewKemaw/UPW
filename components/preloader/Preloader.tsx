@@ -55,7 +55,8 @@ export function Preloader({ onComplete }: PreloaderProps) {
     try {
       if (
         sessionStorage.getItem("gk_preloader_seen") === "true" ||
-        window.location.pathname !== "/"
+        window.location.pathname !== "/" ||
+        window.matchMedia("(prefers-reduced-motion: reduce)").matches
       ) {
         setIsFinished(true);
         return;
@@ -110,8 +111,6 @@ export function Preloader({ onComplete }: PreloaderProps) {
   return (
     <aside
       onClick={dismiss}
-      role="dialog"
-      aria-modal="true"
       aria-label="Portfolio Introduction and Preloader"
       className={`fixed inset-0 z-[100] flex flex-col justify-between p-6 sm:p-10 md:p-14 lg:p-16 bg-theme-page text-theme-primary font-sans cursor-pointer select-none overflow-hidden transition-transform duration-700 ease-[cubic-bezier(0.77,0,0.175,1)] ${
         isExiting ? "-translate-y-full pointer-events-none" : "translate-y-0"
@@ -174,9 +173,9 @@ export function Preloader({ onComplete }: PreloaderProps) {
           {phaseIndex === 2 ? (
             /* Phase 3: Giant Multi-Color Monogram with Pure Lexend Subtitle */
             <div className="flex flex-col items-center animate-in zoom-in-90 fade-in duration-500 ease-out font-sans w-full">
-              <h1 className="text-6xl sm:text-8xl md:text-[12rem] lg:text-[15rem] font-black tracking-tighter hatch-text-band leading-none select-none drop-shadow-sm font-sans">
+              <p className="text-6xl sm:text-8xl md:text-[12rem] lg:text-[15rem] font-black tracking-tighter hatch-text-band leading-none select-none drop-shadow-sm font-sans">
                 GK
-              </h1>
+              </p>
               <div className="mt-2 sm:mt-4 md:mt-5 flex items-center gap-2 sm:gap-3 font-sans text-xs sm:text-base md:text-xl lg:text-2xl font-bold tracking-[0.15em] sm:tracking-[0.25em] text-theme-primary uppercase">
                 <span className="w-3 sm:w-6 md:w-8 h-px bg-theme-primary/40 shrink-0" />
                 <span className="truncate">{current.subtext}</span>
@@ -186,12 +185,12 @@ export function Preloader({ onComplete }: PreloaderProps) {
           ) : (
             /* Phases 1 & 2: Tall Display Typography in Pure Lexend */
             <div className="overflow-hidden w-full font-sans px-2">
-              <h1
+              <p
                 key={current.headline}
                 className="text-2xl xs:text-3xl sm:text-5xl md:text-6xl lg:text-8xl font-black tracking-tighter uppercase leading-[1.05] sm:leading-[0.95] text-theme-primary animate-in slide-in-from-bottom-12 fade-in duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] select-none font-sans break-words"
               >
                 {current.headline}
-              </h1>
+              </p>
             </div>
           )}
         </div>

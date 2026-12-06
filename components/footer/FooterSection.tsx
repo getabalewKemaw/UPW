@@ -163,7 +163,10 @@ export function FooterSection() {
       </div>
 
       {/* 3. THE MONUMENTAL CENTERPIECE SPANNING TO THE BOTTOM */}
-      <div className="w-full flex flex-col items-center justify-center pt-6 sm:pt-8 md:pt-10 pb-0 text-center select-none overflow-visible">
+      <div
+        aria-hidden="true"
+        className="w-full flex flex-col items-center justify-center pt-6 sm:pt-8 md:pt-10 pb-0 text-center select-none overflow-visible"
+      >
         <div
           onClick={() => {
             sound.playAffirm();
@@ -182,9 +185,9 @@ export function FooterSection() {
           </div>
 
           {/* Desktop Display: Single-Line Full Name (Monumental & impactful, G & W cleanly visible) */}
-          <h1 className="hidden md:block text-[6.8vw] md:text-[7.6vw] lg:text-[8.2vw] xl:text-[8.8vw] 2xl:text-[9.2vw] font-black tracking-tight leading-[0.86] select-none uppercase whitespace-nowrap opacity-20 group-hover:opacity-100 hatch-text-band transition-all duration-500 ease-out font-sans drop-shadow-sm px-4">
+          <span className="hidden md:block text-[6.8vw] md:text-[7.6vw] lg:text-[8.2vw] xl:text-[8.8vw] 2xl:text-[9.2vw] font-black tracking-tight leading-[0.86] select-none uppercase whitespace-nowrap opacity-20 group-hover:opacity-100 hatch-text-band transition-all duration-500 ease-out font-sans drop-shadow-sm px-4">
             GETABALEW KEMAW
-          </h1>
+          </span>
         </div>
       </div>
     </footer>
