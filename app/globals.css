@@ -1,166 +1,174 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #363635;
-  --bg-page: #ffffff;
-  --bg-main: #ffffff;
-  --bg-band: #ffffff;
-  --text-primary: #363635;
-  --text-muted: #5e5e5d;
-  --text-narrative: #4a4a49;
-  --border-color: #c3c3c2;
-  --border-avatar: #363635;
-  --avatar-bg: #f3f4f1;
-  --chip-bg: #f0f0ef;
-  --chip-hover: #e6e6e5;
-  --chip-text: #363635;
-  --chip-active-bg: #363635;
-  --chip-active-text: #ffffff;
-  --chip-highlight-bg: #363635;
-  --chip-highlight-text: #ffffff;
-  --btn-primary-bg: #363635;
-  --btn-primary-text: #ffffff;
-  --btn-secondary-bg: #ffffff;
-  --btn-secondary-text: #363635;
-  --btn-secondary-hover: rgba(54, 54, 53, 0.08);
-  --btn-tertiary-text: #5e5e5d;
-  --popover-bg: #ffffff;
-  --popover-border: #c3c3c2;
-  --popover-text: #363635;
-  --popover-subtext: #5e5e5d;
-  --popover-copy-bg: #f9fbf6;
-  --popover-copy-hover: #efefef;
-  --status-bg: #ffffff;
-  --status-border: #c3c3c2;
-  --status-text: #5e5e5d;
-  --status-bold: #363635;
-  --mention-underline: #c3c3c2;
-  --mention-underline-hover: #363635;
-  --mention-handle-border: #363635;
-  --mention-handle-bg: #ffffff;
-  --mention-wire: #363635;
-  --grain-opacity: 0.3;
+  --background: #bce4e5;
+  --foreground: #243a42;
+  --bg-page: #bce4e5;
+  --bg-main: #bce4e5;
+  --bg-band: #bce4e5;
+  --text-primary: #243a42;
+  --text-muted: #46636f;
+  --text-narrative: #354e59;
+  --border-color: #89a8a8;
+  --border-avatar: #243a42;
+  --avatar-bg: #b4d3d4;
+  --chip-bg: #b4d3d4;
+  --chip-hover: #a4c7c8;
+  --chip-text: #243a42;
+  --chip-active-bg: #243a42;
+  --chip-active-text: #c3e2e3;
+  --chip-highlight-bg: #243a42;
+  --chip-highlight-text: #c3e2e3;
+  --btn-primary-bg: #243a42;
+  --btn-primary-text: #c3e2e3;
+  --btn-secondary-bg: #c3e2e3;
+  --btn-secondary-text: #243a42;
+  --btn-secondary-hover: rgba(36, 58, 66, 0.08);
+  --btn-tertiary-text: #46636f;
+  --popover-bg: #c3e2e3;
+  --popover-border: #89a8a8;
+  --popover-text: #243a42;
+  --popover-subtext: #46636f;
+  --popover-copy-bg: #b4d3d4;
+  --popover-copy-hover: #a4c7c8;
+  --status-bg: #c3e2e3;
+  --status-border: #89a8a8;
+  --status-text: #46636f;
+  --status-bold: #243a42;
+  --mention-underline: #89a8a8;
+  --mention-underline-hover: #243a42;
+  --mention-handle-border: #243a42;
+  --mention-handle-bg: #c3e2e3;
+  --mention-wire: #243a42;
+  --grain-opacity: 0.14;
   --grain-filter: none;
-  --selection-bg: #efefef;
-  --selection-text: #363635;
+  --selection-bg: #b4d3d4;
+  --selection-text: #243a42;
   --hatch-gradient: repeating-linear-gradient(
     -45deg,
-    #363635 0px,
-    #363635 2.5px,
+    #243a42 0px,
+    #243a42 2.5px,
     transparent 2.5px,
     transparent 5px,
-    #f97316 5px,
-    #f97316 7.5px,
+    #007190 5px,
+    #007190 7.5px,
     transparent 7.5px,
     transparent 10px,
-    #06b6d4 10px,
-    #06b6d4 12.5px,
+    #53939c 10px,
+    #53939c 12.5px,
     transparent 12.5px,
     transparent 15px,
-    #6366f1 15px,
-    #6366f1 17.5px,
+    #e0a958 15px,
+    #e0a958 17.5px,
     transparent 17.5px,
     transparent 20px,
-    #10b981 20px,
-    #10b981 22.5px,
+    #354e59 20px,
+    #354e59 22.5px,
     transparent 22.5px,
     transparent 25px
   );
   --hatch-text-gradient: repeating-linear-gradient(
     -45deg,
-    #363635 0px 6px,
-    #f97316 6px 12px,
-    #06b6d4 12px 18px,
-    #6366f1 18px 24px,
-    #10b981 24px 30px
+    #243a42 0px 6px,
+    #007190 6px 12px,
+    #53939c 12px 18px,
+    #e0a958 18px 24px,
+    #354e59 24px 30px
   );
-  --nav-hover-pill: rgba(54, 54, 53, 0.08);
-  --nav-hover-border: rgba(54, 54, 53, 0.16);
-  --nav-active-pill: rgba(54, 54, 53, 0.12);
-  --nav-active-border: rgba(54, 54, 53, 0.22);
+  --nav-hover-pill: rgba(36, 58, 66, 0.08);
+  --nav-hover-border: rgba(36, 58, 66, 0.16);
+  --nav-active-pill: rgba(36, 58, 66, 0.12);
+  --nav-active-border: rgba(36, 58, 66, 0.24);
+  --accent-dot: #e0a958;
+  --accent-dot-strong: #d99b43;
+  --accent-icon: #b88635;
+  --accent-glow: rgba(224, 169, 88, 0.85);
 }
 
 .dark,
 [data-theme="dark"] {
-  --background: #18181b;
-  --foreground: #f4f4f5;
-  --bg-page: #18181b;
-  --bg-main: #18181b;
-  --bg-band: #18181b;
-  --text-primary: #f4f4f5;
-  --text-muted: #a1a1aa;
-  --text-narrative: #d4d4d8;
-  --border-color: #3f3f46;
-  --border-avatar: #52525b;
-  --avatar-bg: #27272a;
-  --chip-bg: #27272a;
-  --chip-hover: #3f3f46;
-  --chip-text: #f4f4f5;
-  --chip-active-bg: #f4f4f5;
-  --chip-active-text: #18181b;
-  --chip-highlight-bg: #f4f4f5;
-  --chip-highlight-text: #18181b;
-  --btn-primary-bg: #f4f4f5;
-  --btn-primary-text: #18181b;
-  --btn-secondary-bg: #27272a;
-  --btn-secondary-text: #f4f4f5;
-  --btn-secondary-hover: rgba(244, 244, 245, 0.12);
-  --btn-tertiary-text: #a1a1aa;
-  --popover-bg: #27272a;
-  --popover-border: #3f3f46;
-  --popover-text: #f4f4f5;
-  --popover-subtext: #a1a1aa;
-  --popover-copy-bg: #1f1f23;
-  --popover-copy-hover: #333338;
-  --status-bg: #27272a;
-  --status-border: #3f3f46;
-  --status-text: #a1a1aa;
-  --status-bold: #f4f4f5;
-  --mention-underline: #52525b;
-  --mention-underline-hover: #f4f4f5;
-  --mention-handle-border: #f4f4f5;
-  --mention-handle-bg: #27272a;
-  --mention-wire: #f4f4f5;
-  --grain-opacity: 0.10;
+  --background: #2a1532;
+  --foreground: #ebf8f1;
+  --bg-page: #2a1532;
+  --bg-main: #2a1532;
+  --bg-band: #2a1532;
+  --text-primary: #ebf8f1;
+  --text-muted: #92a89c;
+  --text-narrative: #d4e6dc;
+  --border-color: #473a4c;
+  --border-avatar: #473a4c;
+  --avatar-bg: #38273f;
+  --chip-bg: #38273f;
+  --chip-hover: #473a4c;
+  --chip-text: #ebf8f1;
+  --chip-active-bg: #ebf8f1;
+  --chip-active-text: #2a1532;
+  --chip-highlight-bg: #ebf8f1;
+  --chip-highlight-text: #2a1532;
+  --btn-primary-bg: #ebf8f1;
+  --btn-primary-text: #2a1532;
+  --btn-secondary-bg: #38273f;
+  --btn-secondary-text: #ebf8f1;
+  --btn-secondary-hover: rgba(235, 248, 241, 0.12);
+  --btn-tertiary-text: #92a89c;
+  --popover-bg: #38273f;
+  --popover-border: #473a4c;
+  --popover-text: #ebf8f1;
+  --popover-subtext: #92a89c;
+  --popover-copy-bg: #2a1532;
+  --popover-copy-hover: #473a4c;
+  --status-bg: #38273f;
+  --status-border: #473a4c;
+  --status-text: #92a89c;
+  --status-bold: #ebf8f1;
+  --mention-underline: #473a4c;
+  --mention-underline-hover: #ebf8f1;
+  --mention-handle-border: #ebf8f1;
+  --mention-handle-bg: #38273f;
+  --mention-wire: #ebf8f1;
+  --grain-opacity: 0.08;
   --grain-filter: invert(1);
-  --selection-bg: #3f3f46;
-  --selection-text: #f4f4f5;
+  --selection-bg: #473a4c;
+  --selection-text: #ebf8f1;
   --hatch-gradient: repeating-linear-gradient(
     -45deg,
-    #f4f4f5 0px,
-    #f4f4f5 2.5px,
+    #ebf8f1 0px,
+    #ebf8f1 2.5px,
     transparent 2.5px,
     transparent 5px,
-    #f97316 5px,
-    #f97316 7.5px,
+    #cb2f43 5px,
+    #cb2f43 7.5px,
     transparent 7.5px,
     transparent 10px,
-    #06b6d4 10px,
-    #06b6d4 12.5px,
+    #cb2f43 10px,
+    #cb2f43 12.5px,
     transparent 12.5px,
     transparent 15px,
-    #6366f1 15px,
-    #6366f1 17.5px,
+    #59256a 15px,
+    #59256a 17.5px,
     transparent 17.5px,
     transparent 20px,
-    #10b981 20px,
-    #10b981 22.5px,
+    #009465 20px,
+    #009465 22.5px,
     transparent 22.5px,
     transparent 25px
   );
   --hatch-text-gradient: repeating-linear-gradient(
     -45deg,
-    #f4f4f5 0px 6px,
-    #f97316 6px 12px,
-    #06b6d4 12px 18px,
-    #6366f1 18px 24px,
-    #10b981 24px 30px
+    #ebf8f1 0px 6px,
+    #cb2f43 6px 12px,
+    #cb2f43 12px 18px,
+    #59256a 18px 24px,
+    #009465 24px 30px
   );
-  --nav-hover-pill: rgba(244, 244, 245, 0.12);
-  --nav-hover-border: rgba(244, 244, 245, 0.22);
-  --nav-active-pill: rgba(244, 244, 245, 0.18);
-  --nav-active-border: rgba(244, 244, 245, 0.3);
+  --nav-hover-pill: rgba(235, 248, 241, 0.12);
+  --nav-hover-border: rgba(235, 248, 241, 0.22);
+  --nav-active-pill: rgba(235, 248, 241, 0.18);
+  --nav-active-border: rgba(235, 248, 241, 0.3);
+  --accent-dot: #cb2f43;
+  --accent-dot-strong: #cb2f43;
+  --accent-icon: #cb2f43;
+  --accent-glow: rgba(203, 47, 67, 0.85);
 }
 
 @theme inline {
@@ -414,14 +422,14 @@ a, button {
 
 .mention-root:hover .mention-link {
   border: 1px dashed var(--text-primary);
-  background-color: rgba(54, 54, 53, 0.04);
+  background-color: rgba(36, 58, 66, 0.06);
   text-decoration: none;
 }
 
 .dark .mention-root:hover .mention-link,
 [data-theme="dark"] .mention-root:hover .mention-link {
   border: 1px dashed var(--text-primary);
-  background-color: rgba(237, 237, 235, 0.08);
+  background-color: rgba(235, 248, 241, 0.08);
   text-decoration: none;
 }
 
@@ -542,30 +550,30 @@ a, button {
   animation: spark-burst 400ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
 }
 
-/* Form Input Boxes: Crisp visible outline on idle, bold animated rainbow border on focus */
+/* Form Input Boxes: Crisp visible outline on idle, bold animated hatch border on focus */
 .form-input-box {
   position: relative;
   width: 100%;
   border-radius: 0.75rem;
-  border: 2px solid #b3b3b1;
-  background-color: #fafaf9;
+  border: 2px solid var(--border-color);
+  background-color: var(--popover-bg);
   transition: border-color 0.15s ease, background-color 0.15s ease;
   box-shadow: none !important;
 }
 
 .dark .form-input-box,
 [data-theme="dark"] .form-input-box {
-  border-color: #3e3e3d;
-  background-color: #171716;
+  border-color: var(--border-color);
+  background-color: var(--popover-copy-bg);
 }
 
 .form-input-box:hover {
-  border-color: #888886;
+  border-color: var(--text-muted);
 }
 
 .dark .form-input-box:hover,
 [data-theme="dark"] .form-input-box:hover {
-  border-color: #555554;
+  border-color: var(--text-muted);
 }
 
 .form-input-box:focus-within,
@@ -585,16 +593,16 @@ a, button {
 
 /* Outer Form Card Container */
 .form-card-container {
-  border: 2px solid #c8c8c6;
-  background-color: #fafaf9;
+  border: 2px solid var(--border-color);
+  background-color: var(--popover-bg);
   transition: all 0.2s ease;
   box-shadow: none !important;
 }
 
 .dark .form-card-container,
 [data-theme="dark"] .form-card-container {
-  border-color: #2e2e2d;
-  background-color: #141413;
+  border-color: var(--border-color);
+  background-color: var(--popover-bg);
 }
 
 .form-card-container:focus-within,

@@ -73,7 +73,7 @@ export function MobileNavDrawer({
               <span
                 className={`w-2.5 h-2.5 rounded-full transition-all duration-200 ${
                   isActive
-                    ? "bg-emerald-500 scale-100 shadow-[0_0_8px_rgba(16,185,129,0.8)]"
+                    ? "bg-[var(--accent-dot)] scale-100 shadow-[0_0_8px_var(--accent-glow)]"
                     : "bg-transparent scale-50 opacity-0 group-hover:opacity-40 group-hover:bg-theme-muted"
                 }`}
               />

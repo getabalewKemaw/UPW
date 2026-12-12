@@ -44,7 +44,7 @@ export function FooterSection() {
     <footer
       id="footer"
       aria-label="Footer"
-      className="w-full flex flex-col pt-12 sm:pt-16 pb-0 border-t border-theme/20 text-left items-start gap-8 sm:gap-10 font-sans select-none"
+      className="w-full flex flex-col pt-12 sm:pt-16 pb-4 sm:pb-6 border-t border-theme/20 text-left items-start gap-8 sm:gap-10 font-sans select-none"
     >
       {/* 1. TOP NAVIGATION & SOCIAL BAR (Increased comfortable font sizes) */}
       <div className="w-full flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-6 sm:pb-8 border-b border-theme/15">
@@ -162,34 +162,6 @@ export function FooterSection() {
         </div>
       </div>
 
-      {/* 3. THE MONUMENTAL CENTERPIECE SPANNING TO THE BOTTOM */}
-      <div
-        aria-hidden="true"
-        className="w-full flex flex-col items-center justify-center pt-6 sm:pt-8 md:pt-10 pb-0 text-center select-none overflow-visible"
-      >
-        <div
-          onClick={() => {
-            sound.playAffirm();
-          }}
-          title="Getabalew Kemaw · Fullstack Software Engineer"
-          className="inline-block cursor-pointer select-none transition-transform duration-500 ease-out hover:-translate-y-2 sm:hover:-translate-y-3.5 active:scale-[0.99] group px-4 sm:px-6"
-        >
-          {/* Mobile Display: Two bold stacked lines */}
-          <div className="flex md:hidden flex-col items-center justify-center leading-none">
-            <span className="text-[14.5vw] sm:text-[13vw] font-black tracking-tight leading-[0.86] select-none uppercase opacity-20 group-hover:opacity-100 hatch-text-band transition-all duration-500 ease-out font-sans px-2">
-              GETABALEW
-            </span>
-            <span className="text-[14.5vw] sm:text-[13vw] font-black tracking-tight leading-[0.86] select-none uppercase opacity-20 group-hover:opacity-100 hatch-text-band transition-all duration-500 ease-out font-sans px-2">
-              KEMAW
-            </span>
-          </div>
-
-          {/* Desktop Display: Single-Line Full Name (Monumental & impactful, G & W cleanly visible) */}
-          <span className="hidden md:block text-[6.8vw] md:text-[7.6vw] lg:text-[8.2vw] xl:text-[8.8vw] 2xl:text-[9.2vw] font-black tracking-tight leading-[0.86] select-none uppercase whitespace-nowrap opacity-20 group-hover:opacity-100 hatch-text-band transition-all duration-500 ease-out font-sans drop-shadow-sm px-4">
-            GETABALEW KEMAW
-          </span>
-        </div>
-      </div>
     </footer>
   );
 }

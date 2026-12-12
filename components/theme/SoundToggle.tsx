@@ -35,7 +35,7 @@ export function SoundToggle({ className = "" }: SoundToggleProps) {
       } ${className}`}
     >
       {enabled ? (
-        <Volume2 className="w-[17px] h-[17px] sm:w-[19px] sm:h-[19px] transition-transform duration-200 hover:scale-110 text-emerald-500 dark:text-emerald-400" />
+        <Volume2 className="w-[17px] h-[17px] sm:w-[19px] sm:h-[19px] transition-transform duration-200 hover:scale-110 text-[var(--accent-icon)]" />
       ) : (
         <VolumeX className="w-[17px] h-[17px] sm:w-[19px] sm:h-[19px] transition-transform duration-200 opacity-60 hover:opacity-100" />
       )}

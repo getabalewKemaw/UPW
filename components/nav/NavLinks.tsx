@@ -137,7 +137,7 @@ export function NavLinks({ activeId: propActiveId, onSelect }: NavLinksProps) {
               {item.label}
             </span>
             {isActive && (
-              <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 shrink-0 shadow-[0_0_6px_rgba(16,185,129,0.85)]" />
+              <span className="w-1.5 h-1.5 rounded-full bg-[var(--accent-dot)] shrink-0 shadow-[0_0_6px_var(--accent-glow)]" />
             )}
           </>
         );

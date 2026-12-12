@@ -31,8 +31,8 @@ export function NavBrand() {
         />
         {/* Animated Live Availability Indicator */}
         <span className="absolute bottom-0 right-0 flex h-2.5 w-2.5 sm:h-3 sm:w-3">
-          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-          <span className="relative inline-flex rounded-full h-2.5 w-2.5 sm:h-3 sm:w-3 bg-emerald-500 border-2 border-theme-page" />
+          <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[var(--accent-dot)] opacity-75" />
+          <span className="relative inline-flex rounded-full h-2.5 w-2.5 sm:h-3 sm:w-3 bg-[var(--accent-dot-strong)] border-2 border-theme-page" />
         </span>
       </div>
 
