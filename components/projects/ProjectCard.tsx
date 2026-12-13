@@ -67,8 +67,7 @@ export function ProjectCard({ project, index, onOpenDetails }: ProjectCardProps)
             src={project.image}
             alt={`Full screenshot and UI posture of ${project.title}`}
             fill
-            sizes="(max-width: 1024px) 100vw, 42vw"
-            priority={index === 0}
+            sizes="(max-width: 640px) 92vw, (max-width: 1024px) 85vw, 340px"
             className="object-contain p-2 sm:p-3 transition-transform duration-500 ease-out group-hover:scale-[1.02]"
           />
 

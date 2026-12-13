@@ -1,81 +1,36 @@
-# Getabalew Kemaw — Full-Stack Software Engineer, AI Developer & ML/RAG Systems Engineer
+# Getabalew Kemaw
 
-> Full-Stack Software Engineer, AI Developer, and ML Engineer specializing in dependable web products, distributed backend systems, business automation, test automation, cloud infrastructure, Machine Learning (ML), and RAG systems (Retrieval-Augmented Generation & Hybrid Search). Based in Ethiopia · Open to remote opportunities worldwide (US, UK, EU, Dubai) and open to relocation.
+> Full-Stack Software Engineer, AI Developer, and ML/RAG Systems Engineer based in Addis Ababa, Ethiopia. Specializing in scalable Next.js/React web products, Python FastAPI and Java Spring Boot backends, PostgreSQL optimization, Playwright QA automation, Docker DevOps, and Retrieval-Augmented Generation (RAG). Open to remote opportunities worldwide (US, UK, EU, Dubai) and relocation.
 
-## SEO, Search Aliases & Indexing Keywords
-- **Name Variations**: Getabalew, Getabalew Kemaw, Getabalee, getabalewkema, GetabalewKemaw, Getabalew K.
-- **Role Keywords**: Full-Stack Developer, AI Developer, AI Engineer, Machine Learning Engineer, ML Engineer, ML Developer, RAG System Developer, Fullstack Developer in Ethiopia, Software Engineer in Ethiopia, Senior Software Engineer Addis Ababa, Fullstack Web Developer, Backend Engineer Ethiopia, Mobile App Developer Ethiopia, AI Engineer Ethiopia, AI Developer Ethiopia, ML Engineer Ethiopia.
-- **Specializations**: AI Development, Machine Learning (ML), RAG Systems, Retrieval-Augmented Generation (RAG), LLM Application Engineering, Next.js Developer, React Developer, TypeScript Specialist, Python FastAPI Backend, Spring Boot Java, PostgreSQL Database Optimization, Chapa Payment Gateway Integration, Telebirr API Integration, Stripe Developer, Playwright QA Automation, Docker DevOps, Hybrid Vector Search & RAG.
-- **Hiring & Market Queries**: Hire AI Developer, Hire AI Engineer in Ethiopia, Hire ML Engineer, Hire Software Engineer in Ethiopia, Top Fullstack Developer in Ethiopia, RAG System Engineer for Hire, Remote AI Developer US UK EU Dubai, Ethiopian Software Consultant, AllCan Tech Instructor & Developer.
+## Core Pages & Site Navigation
+- [Portfolio Overview](https://getabalewkemaw.pro.et/): Main portfolio featuring profile summary, 5 production system case studies, engineering work history, and direct inquiry form.
+- [About Getabalew Kemaw](https://getabalewkemaw.pro.et/about): Engineering background, instructional work at AllCan Tech, UI/UX craftsmanship principles, and professional story.
+- [Engineering Philosophy & Deep Dives](https://getabalewkemaw.pro.et/engineering): Practical architectural approaches across database optimization, automated Playwright QA, zero-downtime cloud delivery, and grounded RAG systems.
+- [Services & Appointment Booking](https://getabalewkemaw.pro.et/services): Custom software development, business workflow automation (Chapa, Telebirr, Stripe), mobile apps, mentorship, and direct consultation scheduling.
 
-## Quick Facts
-- **Name**: Getabalew Kemaw
-- **Current Role**: Full-Stack Instructor & Developer at AllCan Tech (https://allcan.tech)
-- **Location**: Addis Ababa, Ethiopia (UTC+3 / EAT)
-- **Work Preferences**: Remote Worldwide (US, UK, EU, Dubai overlapping hours) · Open to Relocation · Full-time & Advisory Contracts
-- **Email**: getabalewkemaw@gmail.com
-- **Telegram**: https://t.me/GetabalewKemaw (@GetabalewKemaw)
-- **Phone**: +251 905952906
-- **GitHub**: https://github.com/getabalewKemaw
-- **LinkedIn**: https://www.linkedin.com/in/getabalewkemaw/
+## Agentic & Machine-Readable Resources
+- [Complete Architecture Index (llms-full.txt)](https://getabalewkemaw.pro.et/llms-full.txt): Exhaustive technical breakdown of system case studies, infrastructure decisions, and service specifications.
+- [Agentic Resource Discovery Manifest (ard.json)](https://getabalewkemaw.pro.et/.well-known/ard.json): Standard ARD catalog listing machine-readable portfolio resources, capabilities, and representative queries.
+- [XML Sitemap](https://getabalewkemaw.pro.et/sitemap.xml): Canonical index of all public pages on getabalewkemaw.pro.et.
 
-## Core Disciplines & Technical Capabilities
-1. **Full-Stack Development**: Next.js (App Router, Turbopack, SSR/PPR), React, TypeScript, modern semantic UI/UX craftsmanship, accessible responsive interfaces.
-2. **Backend Engineering**: Node.js, Express, Python (FastAPI), Java (Spring Boot), PostgreSQL, Redis caching, Apache Kafka, transactional ledger state machines with ACID guarantees.
-3. **QA & Test Automation**: Playwright, Jest, Cypress, integration testing, CI/CD automated PR regression blockers, zero-regression workflows.
-4. **DevOps & Cloud Deployments**: Docker, Kubernetes, Nginx, Linux, GitHub Actions, AWS, Google Cloud, zero-downtime rolling deployments, health probe telemetry.
-5. **AI Development, ML & RAG Systems**: Machine Learning (ML), Large Language Model (LLM) agents, Hybrid vector search retrieval, PostgreSQL pgvector, embedding pipelines, semantic similarity, Retrieval-Augmented Generation (RAG), localized document intelligence and reasoning systems.
+## Featured Production Case Studies
+- [Velocore CRM Signal Engine](https://getabalewkemaw.pro.et/#project-velocore): Automated customer signal ingestion and real-time analytics platform built with Next.js, TypeScript, and PostgreSQL.
+- [Teleplay Streaming Platform](https://getabalewkemaw.pro.et/#project-teleplay): Adaptive media transcoding and low-latency streaming pipeline powered by FFmpeg, MSE, and distributed queues.
+- [Flipkart Sentiment Pipeline](https://getabalewkemaw.pro.et/#project-flipkart-sentiment): High-throughput NLP and machine learning sentiment classification pipeline with TF-IDF and scikit-learn.
+- [Meshebesha Commerce Platform](https://getabalewkemaw.pro.et/#project-meshebesha): Full-stack e-commerce platform featuring transactional Chapa and Telebirr payment gateway integrations with HMAC webhook verification.
+- [HireNest SaaS Recruitment Platform](https://getabalewkemaw.pro.et/#project-hirenest): End-to-end hiring platform with role-based access control, Spring Boot microservices, and automated Playwright regression testing.
 
-## 5 Core Engineering Services (Detailed Deliverables)
-1. **Custom Software Solutions** (Web Apps & Rock-Solid Systems):
-   - Intuitive full-stack web applications with clean, effortless interfaces tailored to business needs.
-   - Robust database architectures with ACID transactional guarantees and sub-15ms response times.
-   - Zero-downtime automated deployments with continuous QA regression blockers.
-   - Complete hands-on software training & documentation included so staff operate the platform with ease.
-   - *Tech*: Next.js, React, TypeScript, Node.js, PostgreSQL, Spring Boot, Python FastAPI, Docker, Redis.
+## Services & Capabilities
+- [Custom Software Solutions](https://getabalewkemaw.pro.et/services#service-custom-software): Full-stack web platforms engineered with ACID database guarantees, automated testing, and hands-on staff training.
+- [Business Automation & Payments](https://getabalewkemaw.pro.et/services#service-business-automation): Automated billing, invoicing, and Chapa, Telebirr, and Stripe webhook pipelines.
+- [Mobile Application Development](https://getabalewkemaw.pro.et/services#service-mobile-apps): Offline-first React Native and Expo apps for iOS and Android.
+- [Software Training & Mentorship](https://getabalewkemaw.pro.et/services#service-training-mentorship): Beginner-to-mid-level software coaching, PR reviews, and PostgreSQL performance workshops.
 
-2. **Business Automation & Workflow Engines** (Operations & Payments):
-   - Automated handling of customer orders, invoices, billing, and accounting without repetitive manual work.
-   - Secure payment gateway integrations: **Chapa**, **Telebirr**, and **Stripe** with cryptographic HMAC webhook validation.
-   - Self-healing error detection with real-time alert notifications dispatched to Telegram or Slack.
-   - Complete video walkthroughs and staff training sessions included.
-   - *Tech*: Chapa Payment Gateway, Telebirr API, Stripe API, Apache Kafka, Redis, PostgreSQL, Webhooks.
+## Contact & Verified Profiles
+- [Direct Contact & Inquiry Form](https://getabalewkemaw.pro.et/#contact): Send a project inquiry, architecture consultation request, or collaboration note (< 15 min typical response).
+- [GitHub Profile](https://github.com/getabalewKemaw): Open-source repositories, production systems, and engineering codebases.
+- [LinkedIn Profile](https://www.linkedin.com/in/getabalewkemaw/): Professional experience, education, and career history.
+- [Telegram Direct Contact](https://t.me/GetabalewKemaw): Instant messaging for project scoping and technical talks.
 
-3. **Mobile Application Development** (iOS & Android):
-   - Native-performance mobile apps with 60fps fluidity and clean, intuitive interfaces.
-   - Offline-first data caching and synchronization ensuring zero app freezes during poor connectivity.
-   - Push notifications, biometric FaceID / fingerprint authentication, and camera integrations.
-   - Administrative dashboard training and app store release guidance.
-   - *Tech*: React Native, Expo, TypeScript, SQLite, RESTful APIs, Tailwind CSS.
-
-4. **Software Training & Engineering Mentorship** (Beginner to Mid-Level):
-   - Patient, structured coaching for **complete beginners** starting from coding fundamentals to production deployments.
-   - In-depth line-by-line pull request code reviews teaching maintainable, bug-free architectural habits.
-   - PostgreSQL EXPLAIN query plan masterclasses and indexing performance optimization.
-   - Career mentorship, interview prep, and portfolio building with deployed production projects.
-   - *Taught by*: Active instructor at AllCan Technologies (https://allcan.tech).
-
-5. **Technical Talks, Keynotes & Advisory** (Workshops & Audits):
-   - Interactive keynotes and workshops on AI architectures, Retrieval-Augmented Generation (RAG), and scalable backends.
-   - Independent system architecture audits helping teams avoid expensive server overhead and over-engineered tools.
-   - Complete slide decks, architecture diagrams, and working code repositories provided.
-
-## 5 Featured Production Case Studies
-1. **Real-Time Distributed Telemetry Engine**: High-throughput telemetry pipeline aggregating metrics with sub-15ms query response times using PostgreSQL partitioning and Redis memory buffers.
-2. **ACID Transactional Payment Engine**: Secure multi-gateway payment processing (Chapa, Telebirr, Stripe) with cryptographic HMAC webhook validation and idempotent ledger state transitions preventing double-charges.
-3. **Hybrid Vector RAG Search Platform**: Dual-mode semantic search combining lexical BM25 and pgvector embeddings for grounded, hallucination-free document retrieval.
-4. **Enterprise Playwright End-to-End Automated QA Suite**: Automated test suite simulating complex user flows, payment edge cases, and network timeouts across Chromium, Firefox, and WebKit on every pull request.
-5. **Containerized Zero-Downtime Multi-Stage Cloud Pipeline**: Minimal Docker images with Nginx reverse proxying, GitHub Actions CI/CD, and automatic health probe rollbacks for consistent 99.9% uptime.
-
-## Client Services & Delivery Process
-All engagements follow a transparent 3-step workflow:
-1. **Discovery Scoping Call**: Direct 1-on-1 consultation (< 15 min reply time) to clarify requirements and map milestones without technical jargon.
-2. **Affordable Pricing Agreement**: Predictable, milestone-backed budget with fixed scope and zero hidden fees.
-3. **Agile Delivery & Rapid Shipping**: 1-to-2 week Agile sprints with testable live demo deployments, fast Telegram/Slack feedback loops, and complete hands-on team software training.
-
-## Navigation & Site Routes
-- Home Page (/): Professional overview, 5 targeted production case studies, engineering timeline, and direct communication console.
-- Engineering Deep Dives (/engineering): Practical architectural decisions, database query optimizations, automated test suites, minimal containerization, and business outcomes without hype.
-- Services & Booking (/services): Custom software solutions, business automation, mobile applications, engineering mentorship, 3-step delivery workflow, and direct appointment scheduling.
-- About (/about): Engineering background, AllCan Tech instructional work, craftsmanship philosophy, and story.
-- Exhaustive Architecture Index (/llms-full.txt): Complete technical breakdown of architectural patterns, system case studies, and service specifications.
+## Optional
+- [AllCan Technologies](https://allcan.tech): Technology organization where Getabalew Kemaw serves as Full-Stack Instructor & Developer.

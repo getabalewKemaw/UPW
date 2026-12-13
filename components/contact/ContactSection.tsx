@@ -133,8 +133,7 @@ export function ContactSection() {
               alt="Global connectivity map connecting Addis Ababa to tech hubs worldwide"
               fill
               className="object-cover object-center group-hover:scale-105 transition-transform duration-700 ease-out"
-              sizes="(max-width: 1024px) 100vw, 42vw"
-              priority
+              sizes="(max-width: 1024px) 92vw, 380px"
             />
             {/* Gradient Vignette for Seamless Aesthetic */}
             <div className="absolute inset-0 bg-gradient-to-t from-theme-page/90 via-transparent to-transparent pointer-events-none" />
@@ -179,8 +178,8 @@ export function ContactSection() {
                   className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-[4px] bg-theme-chip text-theme-chip hover:bg-theme-chip-hover text-xs font-mono transition-colors cursor-pointer"
                 >
                   <TelegramIcon className="w-3.5 h-3.5 text-[#229ed9]" />
-                  <span>@GetabalewKemaw</span>
-                  <ExternalLink className="w-3 h-3 opacity-50" />
+                  <span>Telegram</span>
+                  <ExternalLink aria-hidden="true" className="w-3 h-3 opacity-50" />
                 </a>
 
                 <a
@@ -202,7 +201,15 @@ export function ContactSection() {
 
         {/* ---------------- RIGHT: Contact Form (Name, Email, Service, Message) ---------------- */}
         <div className="lg:col-span-7 flex flex-col justify-between p-6 sm:p-8 md:p-10 rounded-2xl sm:rounded-3xl form-card-container text-left items-start w-full">
-          <form onSubmit={handleSubmit} className="w-full flex flex-col gap-5">
+          <form
+            onSubmit={handleSubmit}
+            className="w-full flex flex-col gap-5"
+            {...({
+              toolname: "contact_getabalew_kemaw",
+              tooldescription:
+                "Send a project inquiry, architecture consultation request, or software engineering collaboration message directly to Getabalew Kemaw.",
+            } as Record<string, string>)}
+          >
             <div className="flex flex-col gap-1">
               <span className="text-xs font-mono uppercase tracking-wider text-emerald-500 font-bold">
                 Direct Inquiry Form
@@ -232,6 +239,9 @@ export function ContactSection() {
                     onChange={handleChange}
                     placeholder="e.g. Samuel Yohannes"
                     className="w-full h-12 sm:h-13 px-4 bg-transparent text-theme-primary text-base sm:text-lg font-light focus:outline-none"
+                    {...({
+                      toolparamdescription: "Full name of the person sending the inquiry.",
+                    } as Record<string, string>)}
                   />
                 </div>
               </div>
@@ -254,6 +264,9 @@ export function ContactSection() {
                     onChange={handleChange}
                     placeholder="name@company.com"
                     className="w-full h-12 sm:h-13 px-4 bg-transparent text-theme-primary text-base sm:text-lg font-light focus:outline-none"
+                    {...({
+                      toolparamdescription: "Reply email address for Getabalew Kemaw to respond to.",
+                    } as Record<string, string>)}
                   />
                 </div>
               </div>
@@ -274,6 +287,9 @@ export function ContactSection() {
                   value={formData.service}
                   onChange={handleChange}
                   className="w-full h-12 sm:h-13 px-4 bg-transparent text-theme-primary text-base sm:text-lg font-light focus:outline-none appearance-none cursor-pointer"
+                  {...({
+                    toolparamdescription: "Category of software service, automation, mobile app, training, or consultation requested.",
+                  } as Record<string, string>)}
                 >
                   {SERVICE_OPTIONS.map((opt) => (
                     <option key={opt} value={opt} className="bg-theme-page text-theme-primary">
@@ -305,6 +321,9 @@ export function ContactSection() {
                   onChange={handleChange}
                   placeholder="Describe your project, custom software vision, timeline, or training goals..."
                   className="w-full min-h-[140px] sm:min-h-[160px] p-4 bg-transparent text-theme-primary text-base sm:text-lg font-light focus:outline-none resize-y"
+                  {...({
+                    toolparamdescription: "Detailed description of the project scope, timeline, or question.",
+                  } as Record<string, string>)}
                 />
               </div>
             </div>

@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { Lexend } from "next/font/google";
 import Script from "next/script";
 import { HatchPerimeter } from "@/components/frame/HatchPerimeter";
-import { Analytics } from "@vercel/analytics/next";
+import { VercelAnalytics } from "@/components/analytics/VercelAnalytics";
 import "./globals.css";
 
 const lexend = Lexend({
@@ -166,6 +166,57 @@ export default function RootLayout({
     },
   };
 
+  const siteNavigationSchema = {
+    "@context": "https://schema.org",
+    "@type": "ItemList",
+    "@id": "https://getabalewkemaw.pro.et/#navigation",
+    name: "Primary Navigation",
+    itemListElement: [
+      {
+        "@type": "SiteNavigationElement",
+        position: 1,
+        name: "Overview",
+        description: "Portfolio overview, featured systems, and engineering background of Getabalew Kemaw.",
+        url: "https://getabalewkemaw.pro.et/",
+      },
+      {
+        "@type": "SiteNavigationElement",
+        position: 2,
+        name: "About Getabalew Kemaw",
+        description: "Engineering story, AllCan Tech mentorship, and UI/UX craftsmanship philosophy.",
+        url: "https://getabalewkemaw.pro.et/about",
+      },
+      {
+        "@type": "SiteNavigationElement",
+        position: 3,
+        name: "Engineering & Architecture",
+        description: "Backend performance optimization, Playwright QA automation, Docker DevOps, and RAG systems.",
+        url: "https://getabalewkemaw.pro.et/engineering",
+      },
+      {
+        "@type": "SiteNavigationElement",
+        position: 4,
+        name: "Services & Booking",
+        description: "Custom software solutions, Chapa/Telebirr/Stripe automation, mobile apps, and technical consultation booking.",
+        url: "https://getabalewkemaw.pro.et/services",
+      },
+      {
+        "@type": "SiteNavigationElement",
+        position: 5,
+        name: "Projects",
+        description: "Production systems spanning CRM signal ingestion, streaming transcoding, ML sentiment pipelines, and e-commerce.",
+        url: "https://getabalewkemaw.pro.et/#projects",
+      },
+      {
+        "@type": "SiteNavigationElement",
+        position: 6,
+        name: "Contact",
+        description: "Direct inquiry form and communication channels for software engineering projects and advisory.",
+        url: "https://getabalewkemaw.pro.et/#contact",
+      },
+    ],
+  };
+
   return (
     <html
       lang="en"
@@ -174,6 +225,7 @@ export default function RootLayout({
       className={`${lexend.variable} ${lexend.className} h-full antialiased`}
     >
       <head>
+        <link rel="ard" href="/.well-known/ard.json" />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(personSchema) }}
@@ -181,6 +233,10 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
+        />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(siteNavigationSchema) }}
         />
       </head>
       <body className={`${lexend.className} min-h-full flex flex-col font-sans text-theme-primary bg-theme-page`}>
@@ -209,7 +265,7 @@ export default function RootLayout({
         <HatchPerimeter>
           {children}
         </HatchPerimeter>
-        <Analytics />
+        <VercelAnalytics />
       </body>
     </html>
   );

@@ -1,0 +1,146 @@
+{
+  "entries": [
+    {
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:getabalewkemaw.pro.et:site:portfolio-home",
+      "displayName": "Getabalew Kemaw — Software Engineer & AI Developer Portfolio",
+      "type": "text/html",
+      "url": "https://getabalewkemaw.pro.et/",
+      "description": "Primary portfolio homepage showcasing Getabalew Kemaw's production systems, engineering experience, and direct contact inquiry tool.",
+      "tags": [
+        "portfolio",
+        "software-engineer",
+        "ai-developer",
+        "getabalew-kemaw"
+      ],
+      "representativeQueries": [
+        "Who is Getabalew Kemaw?",
+        "Getabalew Kemaw software engineering portfolio and projects",
+        "How to contact Getabalew Kemaw for software development"
+      ],
+      "trustManifest": {
+        "identity": "https://getabalewkemaw.pro.et",
+        "identityType": "https"
+      }
+    },
+    {
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:getabalewkemaw.pro.et:site:about",
+      "displayName": "About Getabalew Kemaw — Background & Craftsmanship",
+      "type": "text/html",
+      "url": "https://getabalewkemaw.pro.et/about",
+      "description": "Professional background, AllCan Tech instructional work, engineering execution philosophy, and verified profile links.",
+      "tags": [
+        "about",
+        "biography",
+        "allcan-tech",
+        "ethiopia"
+      ],
+      "representativeQueries": [
+        "Tell me about Getabalew Kemaw's background and experience",
+        "Where is Getabalew Kemaw based and what is his teaching experience?"
+      ],
+      "trustManifest": {
+        "identity": "https://getabalewkemaw.pro.et",
+        "identityType": "https"
+      }
+    },
+    {
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:getabalewkemaw.pro.et:catalog:llms-overview",
+      "displayName": "Getabalew Kemaw Portfolio Index (llms.txt)",
+      "type": "text/markdown",
+      "url": "https://getabalewkemaw.pro.et/llms.txt",
+      "description": "Structured Markdown index of Getabalew Kemaw's software engineering portfolio, production case studies, services, and verified contact channels.",
+      "tags": [
+        "portfolio",
+        "software-engineer",
+        "ai-developer",
+        "rag",
+        "llms-txt",
+        "ethiopia"
+      ],
+      "representativeQueries": [
+        "Who is Getabalew Kemaw and what are his core engineering skills?",
+        "What production projects has Getabalew Kemaw built?",
+        "How can I contact or hire Getabalew Kemaw?"
+      ],
+      "trustManifest": {
+        "identity": "https://getabalewkemaw.pro.et",
+        "identityType": "https"
+      }
+    },
+    {
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:getabalewkemaw.pro.et:docs:llms-full",
+      "displayName": "Getabalew Kemaw Complete Architecture Specification (llms-full.txt)",
+      "type": "text/markdown",
+      "url": "https://getabalewkemaw.pro.et/llms-full.txt",
+      "description": "Comprehensive technical breakdown of Getabalew Kemaw's backend systems, Hybrid Search RAG pipelines, Chapa/Telebirr payment integrations, QA automation, and service deliverables.",
+      "tags": [
+        "architecture",
+        "backend",
+        "rag-systems",
+        "chapa",
+        "telebirr",
+        "playwright"
+      ],
+      "representativeQueries": [
+        "Show the full technical architecture of Getabalew Kemaw's projects",
+        "Does Getabalew Kemaw have experience with Chapa and Telebirr payment integrations?",
+        "What is Getabalew Kemaw's tech stack for AI and RAG systems?"
+      ],
+      "trustManifest": {
+        "identity": "https://getabalewkemaw.pro.et",
+        "identityType": "https"
+      }
+    },
+    {
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:getabalewkemaw.pro.et:service:consulting-and-booking",
+      "displayName": "Engineering Services, Automation & Appointment Booking",
+      "type": "text/html",
+      "url": "https://getabalewkemaw.pro.et/services",
+      "description": "Custom software development, workflow automation, mobile app development, software training, and appointment booking tiers with Getabalew Kemaw.",
+      "tags": [
+        "services",
+        "consulting",
+        "automation",
+        "mentorship",
+        "booking"
+      ],
+      "representativeQueries": [
+        "What software engineering services does Getabalew Kemaw offer?",
+        "How do I book an architecture consultation or mentorship session with Getabalew Kemaw?",
+        "What is Getabalew Kemaw's 3-step project delivery process?"
+      ],
+      "trustManifest": {
+        "identity": "https://getabalewkemaw.pro.et",
+        "identityType": "https"
+      }
+    },
+    {
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:getabalewkemaw.pro.et:docs:engineering-principles",
+      "displayName": "Engineering Philosophy & Architectural Principles",
+      "type": "text/html",
+      "url": "https://getabalewkemaw.pro.et/engineering",
+      "description": "Deep-dive into database optimization, targeted E2E testing, containerized cloud delivery, and grounded AI/RAG architecture practices.",
+      "tags": [
+        "engineering",
+        "databases",
+        "devops",
+        "testing",
+        "ai-architecture"
+      ],
+      "representativeQueries": [
+        "How does Getabalew Kemaw approach database and backend performance?",
+        "What is Getabalew Kemaw's methodology for automated testing and deployment?"
+      ],
+      "trustManifest": {
+        "identity": "https://getabalewkemaw.pro.et",
+        "identityType": "https"
+      }
+    }
+  ]
+}

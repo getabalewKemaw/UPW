@@ -1,6 +1,7 @@
 "use client";
 
 import React from "react";
+import type { IconType } from "react-icons";
 import {
   SiNextdotjs,
   SiReact,
@@ -45,156 +46,167 @@ interface TechIconProps {
 export function TechIcon({ name, className = "w-4 h-4" }: TechIconProps) {
   const norm = name.toLowerCase();
 
+  const renderIcon = (
+    Icon: IconType,
+    colorClass: string
+  ) => (
+    <Icon
+      aria-hidden={true}
+      focusable="false"
+      className={`${className} ${colorClass} shrink-0`}
+    />
+  );
+
   // Next.js
   if (norm.includes("next")) {
-    return <SiNextdotjs className={`${className} text-zinc-900 dark:text-zinc-100 shrink-0`} />;
+    return renderIcon(SiNextdotjs, "text-zinc-900 dark:text-zinc-100");
   }
 
   // React
   if (norm.includes("react")) {
-    return <SiReact className={`${className} text-[#00d8ff] shrink-0`} />;
+    return renderIcon(SiReact, "text-[#00d8ff]");
   }
 
   // TypeScript
   if (norm.includes("typescript")) {
-    return <SiTypescript className={`${className} text-[#3178c6] shrink-0`} />;
+    return renderIcon(SiTypescript, "text-[#3178c6]");
   }
 
   // Python
   if (norm.includes("python")) {
-    return <SiPython className={`${className} text-[#3776ab] shrink-0`} />;
+    return renderIcon(SiPython, "text-[#3776ab]");
   }
 
   // Java
   if (norm.includes("java") && !norm.includes("script")) {
-    return <FaJava className={`${className} text-[#e76f00] shrink-0`} />;
+    return renderIcon(FaJava, "text-[#e76f00]");
   }
 
   // Spring Boot
   if (norm.includes("spring")) {
-    return <SiSpringboot className={`${className} text-[#6db33f] shrink-0`} />;
+    return renderIcon(SiSpringboot, "text-[#6db33f]");
   }
 
   // PostgreSQL
   if (norm.includes("postgres")) {
-    return <SiPostgresql className={`${className} text-[#336791] shrink-0`} />;
+    return renderIcon(SiPostgresql, "text-[#336791]");
   }
 
   // Tailwind CSS
   if (norm.includes("tailwind")) {
-    return <SiTailwindcss className={`${className} text-[#38bdf8] shrink-0`} />;
+    return renderIcon(SiTailwindcss, "text-[#38bdf8]");
   }
 
   // Express.js
   if (norm.includes("express")) {
-    return <SiExpress className={`${className} text-zinc-700 dark:text-zinc-300 shrink-0`} />;
+    return renderIcon(SiExpress, "text-zinc-700 dark:text-zinc-300");
   }
 
   // Prisma
   if (norm.includes("prisma")) {
-    return <SiPrisma className={`${className} text-zinc-900 dark:text-zinc-100 shrink-0`} />;
+    return renderIcon(SiPrisma, "text-zinc-900 dark:text-zinc-100");
   }
 
   // Gemini AI / Google AI
   if (norm.includes("gemini") || norm.includes("ai")) {
-    return <FaRobot className={`${className} text-amber-500 shrink-0`} />;
+    return renderIcon(FaRobot, "text-amber-500");
   }
 
   // Telegram
   if (norm.includes("telegram")) {
-    return <SiTelegram className={`${className} text-[#229ed9] shrink-0`} />;
+    return renderIcon(SiTelegram, "text-[#229ed9]");
   }
 
   // Gmail
   if (norm.includes("gmail") || norm.includes("mail")) {
-    return <SiGmail className={`${className} text-[#ea4335] shrink-0`} />;
+    return renderIcon(SiGmail, "text-[#ea4335]");
   }
 
   // FFmpeg & Streaming
   if (norm.includes("ffmpeg") || norm.includes("mse") || norm.includes("streaming")) {
-    return <SiFfmpeg className={`${className} text-[#007808] shrink-0`} />;
+    return renderIcon(SiFfmpeg, "text-[#007808]");
   }
 
   // WaveSurfer
   if (norm.includes("wave")) {
-    return <FaWaveSquare className={`${className} text-[#06b6d4] shrink-0`} />;
+    return renderIcon(FaWaveSquare, "text-[#06b6d4]");
   }
 
   // Scikit-Learn
   if (norm.includes("scikit") || norm.includes("forest") || norm.includes("tfidf")) {
-    return <SiScikitlearn className={`${className} text-[#f7931e] shrink-0`} />;
+    return renderIcon(SiScikitlearn, "text-[#f7931e]");
   }
 
   // Pandas
   if (norm.includes("pandas")) {
-    return <SiPandas className={`${className} text-[#150458] dark:text-[#8b5cf6] shrink-0`} />;
+    return renderIcon(SiPandas, "text-[#150458] dark:text-[#8b5cf6]");
   }
 
   // NumPy
   if (norm.includes("numpy")) {
-    return <SiNumpy className={`${className} text-[#4d77cf] shrink-0`} />;
+    return renderIcon(SiNumpy, "text-[#4d77cf]");
   }
 
   // Hugging Face
   if (norm.includes("hugging") || norm.includes("gradio")) {
-    return <SiHuggingface className={`${className} text-[#ffcc4d] shrink-0`} />;
+    return renderIcon(SiHuggingface, "text-[#ffcc4d]");
   }
 
   // Chapa / Payment
   if (norm.includes("chapa") || norm.includes("payment")) {
-    return <FaCreditCard className={`${className} text-emerald-500 shrink-0`} />;
+    return renderIcon(FaCreditCard, "text-emerald-500");
   }
 
   // JWT & Security / RBAC
   if (norm.includes("jwt") || norm.includes("rbac") || norm.includes("security")) {
-    return <SiJsonwebtokens className={`${className} text-[#fb015b] shrink-0`} />;
+    return renderIcon(SiJsonwebtokens, "text-[#fb015b]");
   }
 
   // Hibernate
   if (norm.includes("hibernate") || norm.includes("jpa")) {
-    return <SiHibernate className={`${className} text-[#bcae79] shrink-0`} />;
+    return renderIcon(SiHibernate, "text-[#bcae79]");
   }
 
   // Database
   if (norm.includes("database") || norm.includes("sql")) {
-    return <FaDatabase className={`${className} text-blue-500 shrink-0`} />;
+    return renderIcon(FaDatabase, "text-blue-500");
   }
 
   // RESTful APIs
   if (norm.includes("api") || norm.includes("rest")) {
-    return <FaBroadcastTower className={`${className} text-indigo-500 shrink-0`} />;
+    return renderIcon(FaBroadcastTower, "text-indigo-500");
   }
 
   // Redis
   if (norm.includes("redis")) {
-    return <SiRedis className={`${className} text-[#dc382d] shrink-0`} />;
+    return renderIcon(SiRedis, "text-[#dc382d]");
   }
 
   // Apache Kafka
   if (norm.includes("kafka")) {
-    return <SiApachekafka className={`${className} text-[#231f20] dark:text-[#ededeb] shrink-0`} />;
+    return renderIcon(SiApachekafka, "text-[#231f20] dark:text-[#ededeb]");
   }
 
   // Kubernetes
   if (norm.includes("kuber") || norm.includes("k8s")) {
-    return <SiKubernetes className={`${className} text-[#326ce5] shrink-0`} />;
+    return renderIcon(SiKubernetes, "text-[#326ce5]");
   }
 
   // Google Cloud
   if (norm.includes("google cloud") || norm.includes("gcp")) {
-    return <SiGooglecloud className={`${className} text-[#4285f4] shrink-0`} />;
+    return renderIcon(SiGooglecloud, "text-[#4285f4]");
   }
 
   // AWS
   if (norm.includes("aws") || norm.includes("amazon")) {
-    return <FaAws className={`${className} text-[#ff9900] shrink-0`} />;
+    return renderIcon(FaAws, "text-[#ff9900]");
   }
 
   // Docker
   if (norm.includes("docker")) {
-    return <SiDocker className={`${className} text-[#2496ed] shrink-0`} />;
+    return renderIcon(SiDocker, "text-[#2496ed]");
   }
 
   // Fallback
-  return <FaCode className={`${className} text-theme-muted shrink-0`} />;
+  return renderIcon(FaCode, "text-theme-muted");
 }

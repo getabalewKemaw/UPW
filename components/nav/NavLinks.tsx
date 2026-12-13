@@ -40,20 +40,26 @@ export function NavLinks({ activeId: propActiveId, onSelect }: NavLinksProps) {
     const linkEl = linkRefs.current[targetId];
     const containerEl = containerRef.current;
 
-    if (linkEl && containerEl) {
-      const linkRect = linkEl.getBoundingClientRect();
-      const containerRect = containerEl.getBoundingClientRect();
-      setPillRect({
-        left: linkRect.left - containerRect.left,
-        width: linkRect.width,
-      });
-    }
+    if (!linkEl || !containerEl || containerEl.offsetWidth === 0) return;
+
+    const linkRect = linkEl.getBoundingClientRect();
+    const containerRect = containerEl.getBoundingClientRect();
+    setPillRect({
+      left: linkRect.left - containerRect.left,
+      width: linkRect.width,
+    });
   }, [hoveredId, activeId]);
 
   useEffect(() => {
-    updatePill();
-    const timer = setTimeout(updatePill, 60);
-    return () => clearTimeout(timer);
+    let raf2 = 0;
+    const raf1 = requestAnimationFrame(() => {
+      updatePill();
+      raf2 = requestAnimationFrame(updatePill);
+    });
+    return () => {
+      cancelAnimationFrame(raf1);
+      cancelAnimationFrame(raf2);
+    };
   }, [updatePill]);
 
   // Window resize observer to keep pill aligned

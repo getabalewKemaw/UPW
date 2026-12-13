@@ -52,10 +52,9 @@ export function MobileNavDrawer({
   if (!isOpen) return null;
 
   return (
-    <div
+    <nav
       ref={drawerRef}
       className="hatch-animated-border xl:hidden mt-2 w-[calc(100vw-2rem)] max-w-xs rounded-2xl p-2.5 flex flex-col gap-1 shadow-[0_16px_40px_rgba(0,0,0,0.18)] dark:shadow-[0_16px_48px_rgba(0,0,0,0.7)] transition-all duration-300 animate-in fade-in slide-in-from-top-3 max-h-[80vh] overflow-y-auto"
-      role="menu"
       aria-label="Mobile Navigation"
     >
       <div className="px-3 py-1.5 text-[11px] font-mono uppercase tracking-wider text-theme-muted opacity-75 border-b border-theme/40 mb-1">
@@ -122,7 +121,6 @@ export function MobileNavDrawer({
               href={item.href.startsWith("/") ? item.href : effectiveHref}
               onClick={handleClick}
               className={className}
-              role="menuitem"
             >
               {innerContent}
             </Link>
@@ -137,12 +135,11 @@ export function MobileNavDrawer({
             target={item.isExternal ? "_blank" : undefined}
             rel={item.isExternal ? "noopener noreferrer" : undefined}
             className={className}
-            role="menuitem"
           >
             {innerContent}
           </a>
         );
       })}
-    </div>
+    </nav>
   );
 }

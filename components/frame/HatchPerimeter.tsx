@@ -33,7 +33,7 @@ export function HatchPerimeter({ children, showPreloader = true }: HatchPerimete
       <div className="w-full flex-1 flex flex-row relative z-10 min-w-0">
         {/* Sleek Left Vertical Multi-Color Hatch Band */}
         <div
-          className="w-2.5 sm:w-3.5 md:w-4 border-r border-theme bg-theme-band shrink-0 animate-hatch-left theme-level-0"
+          className="relative w-2.5 sm:w-3.5 md:w-4 border-r border-theme bg-theme-band shrink-0 animate-hatch-left theme-level-0"
           style={{ backgroundImage: "var(--hatch-gradient)" }}
         />
 
@@ -44,7 +44,7 @@ export function HatchPerimeter({ children, showPreloader = true }: HatchPerimete
 
         {/* Sleek Right Vertical Multi-Color Hatch Band */}
         <div
-          className="w-2.5 sm:w-3.5 md:w-4 border-l border-theme bg-theme-band shrink-0 animate-hatch-right theme-level-0"
+          className="relative w-2.5 sm:w-3.5 md:w-4 border-l border-theme bg-theme-band shrink-0 animate-hatch-right theme-level-0"
           style={{ backgroundImage: "var(--hatch-gradient)" }}
         />
       </div>

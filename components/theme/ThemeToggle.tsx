@@ -100,7 +100,7 @@ export function ThemeToggle({ inline = false }: ThemeToggleProps) {
   const iconSize = inline ? "w-[17px] h-[17px] sm:w-[19px] sm:h-[19px]" : "w-5 h-5";
 
   return (
-    <aside className={containerClasses} role="group" aria-label="Theme switcher">
+    <div className={containerClasses} role="group" aria-label="Theme switcher">
       {/* Animated sliding highlight background pill */}
       <div
         className={`absolute top-0.5 bottom-0.5 ${indicatorWidth} rounded-full bg-theme-btn-primary shadow-sm transition-transform duration-300 ease-out pointer-events-none ${
@@ -113,6 +113,7 @@ export function ThemeToggle({ inline = false }: ThemeToggleProps) {
         type="button"
         onClick={(e) => handleSetTheme("light", e)}
         aria-pressed={isClient && theme === "light"}
+        aria-label="Switch to light mode"
         title="Switch to light mode"
         className={`relative z-10 ${buttonSize} rounded-full flex items-center justify-center cursor-pointer transition-colors duration-200 ${
           isClient && theme === "light"
@@ -121,6 +122,7 @@ export function ThemeToggle({ inline = false }: ThemeToggleProps) {
         }`}
       >
         <Sun
+          aria-hidden="true"
           className={`${iconSize} transition-transform duration-300 ${
             isClient && theme === "light" ? "rotate-0 scale-105" : "-rotate-45 scale-90 opacity-70"
           }`}
@@ -132,6 +134,7 @@ export function ThemeToggle({ inline = false }: ThemeToggleProps) {
         type="button"
         onClick={(e) => handleSetTheme("dark", e)}
         aria-pressed={isClient && theme === "dark"}
+        aria-label="Switch to dark mode"
         title="Switch to dark mode"
         className={`relative z-10 ${buttonSize} rounded-full flex items-center justify-center cursor-pointer transition-colors duration-200 ${
           isClient && theme === "dark"
@@ -140,11 +143,12 @@ export function ThemeToggle({ inline = false }: ThemeToggleProps) {
         }`}
       >
         <Moon
+          aria-hidden="true"
           className={`${iconSize} transition-transform duration-300 ${
             isClient && theme === "dark" ? "rotate-0 scale-105" : "rotate-45 scale-90 opacity-70"
           }`}
         />
       </button>
-    </aside>
+    </div>
   );
 }

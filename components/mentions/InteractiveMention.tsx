@@ -59,8 +59,8 @@ export function InteractiveMention({
       {/* Floating preview popover with 90° elbow connector wire */}
       <span className="mention-popover absolute left-3 top-full pt-2 z-50 block transform transition-all duration-150">
         {/* SVG 90° elbow connector line with joint dot */}
-        <span className="absolute top-0 left-0 w-4 h-3.5 block pointer-events-none">
-          <svg className="w-full h-full overflow-visible" fill="none">
+        <span aria-hidden="true" className="absolute top-0 left-0 w-4 h-3.5 block pointer-events-none">
+          <svg aria-hidden="true" focusable="false" className="w-full h-full overflow-visible" fill="none">
             <path
               d="M 3.5 0 L 3.5 10 Q 3.5 14 7.5 14 L 16 14"
               stroke="var(--mention-wire)"
@@ -85,6 +85,8 @@ export function InteractiveMention({
             href={href}
             target="_blank"
             rel="noopener noreferrer"
+            aria-hidden="true"
+            tabIndex={-1}
             className="hover:underline inline-flex items-center gap-1 text-theme-popover font-mono"
           >
             <span>{urlText}</span>

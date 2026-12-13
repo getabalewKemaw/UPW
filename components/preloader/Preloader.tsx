@@ -1,7 +1,24 @@
 "use client";
 
-import { useEffect, useState, useCallback } from "react";
+import { useEffect, useState, useCallback, useRef, useSyncExternalStore } from "react";
 import { sound } from "@/utils/sound";
+
+const emptySubscribe = () => () => {};
+
+function getCanShowPreloader(): boolean {
+  try {
+    if (
+      sessionStorage.getItem("gk_preloader_seen") === "true" ||
+      window.location.pathname !== "/" ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      return false;
+    }
+  } catch {
+    // storage unavailable
+  }
+  return true;
+}
 
 interface PreloaderProps {
   onComplete?: () => void;
@@ -30,11 +47,16 @@ const PHASES = [
 ];
 
 export function Preloader({ onComplete }: PreloaderProps) {
-  const [mounted, setMounted] = useState(false);
+  const canShowOnMount = useSyncExternalStore(
+    emptySubscribe,
+    getCanShowPreloader,
+    () => false
+  );
   const [phaseIndex, setPhaseIndex] = useState(0);
   const [isExiting, setIsExiting] = useState(false);
   const [isFinished, setIsFinished] = useState(false);
-  const [progress, setProgress] = useState(0);
+  const progressTextRef = useRef<HTMLSpanElement>(null);
+  const progressBarRef = useRef<HTMLDivElement>(null);
 
   const dismiss = useCallback(() => {
     sound.playClick();
@@ -50,39 +72,31 @@ export function Preloader({ onComplete }: PreloaderProps) {
     }, 450);
   }, [onComplete]);
 
-  // Client-only mount detection and sessionStorage check to ensure 100% SSR hydration match
   useEffect(() => {
-    try {
-      if (
-        sessionStorage.getItem("gk_preloader_seen") === "true" ||
-        window.location.pathname !== "/" ||
-        window.matchMedia("(prefers-reduced-motion: reduce)").matches
-      ) {
-        setIsFinished(true);
-        return;
-      }
-    } catch {
-      // storage unavailable
-    }
-    setMounted(true);
-  }, []);
+    if (!canShowOnMount || isFinished) return;
 
-  useEffect(() => {
-    if (!mounted || isFinished) return;
-
-    // Fast, slick progress interpolation (0 -> 100% over 2.4 seconds)
+    // GPU-composited progress animation via rAF + refs (zero React re-renders)
     const startTime = performance.now();
     const duration = 2400;
+    let rafId = 0;
+    let lastPct = -1;
 
-    const progressInterval = setInterval(() => {
-      const elapsed = performance.now() - startTime;
-      const pct = Math.min(100, Math.round((elapsed / duration) * 100));
-      setProgress(pct);
-
-      if (pct >= 100) {
-        clearInterval(progressInterval);
+    const tick = (now: number) => {
+      const ratio = Math.min(1, (now - startTime) / duration);
+      if (progressBarRef.current) {
+        progressBarRef.current.style.transform = `scaleX(${ratio})`;
       }
-    }, 20);
+      const pct = Math.round(ratio * 100);
+      if (pct !== lastPct && progressTextRef.current) {
+        lastPct = pct;
+        progressTextRef.current.textContent = `${pct < 10 ? `0${pct}` : pct}%`;
+      }
+      if (ratio < 1) {
+        rafId = requestAnimationFrame(tick);
+      }
+    };
+
+    rafId = requestAnimationFrame(tick);
 
     // 800ms per phase (2.4 seconds total duration)
     const t1 = setTimeout(() => setPhaseIndex(1), 800);
@@ -96,15 +110,15 @@ export function Preloader({ onComplete }: PreloaderProps) {
     window.addEventListener("keydown", handleKeyDown);
 
     return () => {
-      clearInterval(progressInterval);
+      cancelAnimationFrame(rafId);
       clearTimeout(t1);
       clearTimeout(t2);
       clearTimeout(tExit);
       window.removeEventListener("keydown", handleKeyDown);
     };
-  }, [mounted, isFinished, dismiss]);
+  }, [canShowOnMount, isFinished, dismiss]);
 
-  if (!mounted || isFinished) return null;
+  if (!canShowOnMount || isFinished) return null;
 
   const current = PHASES[phaseIndex];
 
@@ -135,8 +149,8 @@ export function Preloader({ onComplete }: PreloaderProps) {
       <div className="relative z-10 w-full flex items-center justify-between text-[11px] sm:text-xs md:text-sm font-sans text-theme-muted tracking-wider uppercase">
         <div className="flex items-center gap-2 sm:gap-3">
           <span className="relative flex h-2 w-2 sm:h-2.5 sm:w-2.5 shrink-0">
-            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75" />
-            <span className="relative inline-flex rounded-full h-2 w-2 sm:h-2.5 sm:w-2.5 bg-emerald-500" />
+            <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-[var(--accent-dot)] opacity-75" />
+            <span className="relative inline-flex rounded-full h-2 w-2 sm:h-2.5 sm:w-2.5 bg-[var(--accent-dot-strong)]" />
           </span>
           <span className="font-medium text-theme-primary truncate max-w-[200px] sm:max-w-none">
             GK // BOOT [{current.step}/03]
@@ -210,24 +224,29 @@ export function Preloader({ onComplete }: PreloaderProps) {
       <div className="relative z-10 w-full flex flex-col gap-3 max-w-5xl mx-auto font-sans">
         <div className="w-full flex items-center justify-between text-xs sm:text-sm font-sans text-theme-muted">
           <div className="flex items-center gap-2">
-            <span className="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse" />
+            <span className="w-1.5 h-1.5 rounded-full bg-[var(--accent-dot-strong)] animate-pulse" />
             <span className="tracking-widest uppercase font-medium">
               REVEALING PORTFOLIO
             </span>
           </div>
-          <span className="font-bold text-theme-primary tabular-nums text-sm sm:text-base font-sans">
-            {progress < 10 ? `0${progress}` : progress}%
+          <span
+            ref={progressTextRef}
+            className="font-bold text-theme-primary tabular-nums text-sm sm:text-base font-sans"
+          >
+            00%
           </span>
         </div>
 
-        {/* High-Precision Progress Bar with Animated Hatch Stripes */}
+        {/* High-Precision Progress Bar (GPU-composited scaleX) */}
         <div className="w-full h-1.5 sm:h-2 rounded-full bg-theme-btn-secondary-hover overflow-hidden relative border border-theme/40 shadow-inner">
           <div
-            className="h-full rounded-full transition-all duration-75 ease-out animate-hatch-top relative"
+            ref={progressBarRef}
+            className="h-full w-full origin-left rounded-full relative"
             style={{
-              width: `${progress}%`,
+              transform: "scaleX(0)",
               backgroundImage: "var(--hatch-text-gradient)",
               backgroundSize: "50px 50px",
+              willChange: "transform",
             }}
           >
             {/* Glowing leading-edge spark */}
