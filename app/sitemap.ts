@@ -2,7 +2,7 @@ import { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = (process.env.NEXT_PUBLIC_SITE_URL || "https://getabalewkemaw.pro.et").replace(/\/$/, "");
-  const lastModified = new Date("2026-12-06T00:00:00.000Z");
+  const lastModified = new Date("2026-12-13T00:00:00.000Z");
 
   return [
     {
